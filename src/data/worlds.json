@@ -1,0 +1,163 @@
+[
+ {
+  "id": "desert",
+  "title": "Desert Canyon",
+  "free": true,
+  "tracks": [
+   {
+    "id": 1,
+    "name": "First Dust"
+   },
+   {
+    "id": 2,
+    "name": "Cactus Alley"
+   },
+   {
+    "id": 3,
+    "name": "Canyon Bridge"
+   },
+   {
+    "id": 4,
+    "name": "Sunset Leap"
+   }
+  ]
+ },
+ {
+  "id": "forest",
+  "title": "Muddy Forest",
+  "free": false,
+  "tracks": [
+   {
+    "id": 5,
+    "name": "Puddle Jumper"
+   },
+   {
+    "id": 6,
+    "name": "Waterfall Run"
+   },
+   {
+    "id": 7,
+    "name": "Timber Twist"
+   },
+   {
+    "id": 8,
+    "name": "Stormy Hollow"
+   }
+  ]
+ },
+ {
+  "id": "quarry",
+  "title": "Rocky Quarry",
+  "free": false,
+  "tracks": [
+   {
+    "id": 9,
+    "name": "Gravel Pit"
+   },
+   {
+    "id": 10,
+    "name": "Conveyor Canyon"
+   },
+   {
+    "id": 11,
+    "name": "Big Drop"
+   },
+   {
+    "id": 12,
+    "name": "Rockslide Finale"
+   }
+  ]
+ },
+ {
+  "id": "candy",
+  "title": "Candy Valley",
+  "free": false,
+  "tracks": [
+   {
+    "id": 13,
+    "name": "Gumdrop Getaway"
+   },
+   {
+    "id": 14,
+    "name": "Double Dip Hop"
+   },
+   {
+    "id": 15,
+    "name": "Jellybean Gully"
+   },
+   {
+    "id": 16,
+    "name": "Chocolate Chasm"
+   }
+  ]
+ },
+ {
+  "id": "spooky",
+  "title": "Spooky Hollow",
+  "free": true,
+  "tracks": [
+   {
+    "id": 17,
+    "name": "Lantern Lane Dash"
+   },
+   {
+    "id": 18,
+    "name": "Batty Bridges"
+   },
+   {
+    "id": 19,
+    "name": "Moonrise Slime Slide"
+   },
+   {
+    "id": 20,
+    "name": "Midnight Mega Leap"
+   }
+  ]
+ },
+ {
+  "id": "winter",
+  "title": "Winter Wonderland",
+  "free": false,
+  "tracks": [
+   {
+    "id": 21,
+    "name": "Toy Workshop Run"
+   },
+   {
+    "id": 22,
+    "name": "Snowman Slide"
+   },
+   {
+    "id": 23,
+    "name": "Ice Castle Skate"
+   },
+   {
+    "id": 24,
+    "name": "Aurora Mountain"
+   }
+  ]
+ },
+ {
+  "id": "parrot",
+  "title": "Parrot Island",
+  "free": false,
+  "tracks": [
+   {
+    "id": 25,
+    "name": "Canopy Crash"
+   },
+   {
+    "id": 26,
+    "name": "Lily Lagoon"
+   },
+   {
+    "id": 27,
+    "name": "Shipwreck Isles"
+   },
+   {
+    "id": 28,
+    "name": "Rainbow Summit"
+   }
+  ]
+ }
+]

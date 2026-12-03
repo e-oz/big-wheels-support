@@ -1,0 +1,29 @@
+{
+ "name": "English",
+ "html_lang": "en",
+ "folder": "",
+ "read_here": "Read this guide in English",
+ "site_name": "Big Wheels guide",
+ "skip": "Skip to content",
+ "language": "Language",
+ "menu": "Guide pages",
+ "on_this_page": "On this page",
+ "previous": "Previous",
+ "next": "Next",
+ "download": "Get Big Wheels on the App Store",
+ "footer": "Big Wheels is free to download, with one optional purchase. No ads, no tracking, no data collected.",
+ "contact": "Contact",
+ "free_world": "Free",
+ "locked_world": "Unlock all worlds",
+ "tracks_count": "{n} tracks",
+ "pages": {
+  "index": {"nav": "Home", "title": "Big Wheels guide", "description": "How Big Wheels works: driving, races and pickups, the seven worlds and 28 tracks, the garage, Unlock all worlds, settings and help."},
+  "driving": {"nav": "Driving", "title": "Driving", "description": "The controls, tilt steering, nitro, jumps, mud, ice, rocks, the reset button and Rescue."},
+  "racing": {"nav": "Races & pickups", "title": "Races and pickups", "description": "The countdown, the race screen, coins, stars, nitro, power-ups, smashables, the finish, results and pausing."},
+  "worlds": {"nav": "Worlds & tracks", "title": "Worlds and tracks", "description": "The seven worlds and their 28 tracks, which are free, and how tracks open."},
+  "garage": {"nav": "Garage", "title": "The garage", "description": "Trucks, wheels, paints, rim colours and stickers: trying them on, buying them with coins, and the trophies."},
+  "unlock": {"nav": "Unlock all worlds", "title": "Unlock all worlds", "description": "The game's one purchase: what it opens, where to buy it, Family Sharing, Ask to Buy and Restore Purchases."},
+  "help": {"nav": "Settings & help", "title": "Settings and help", "description": "Settings, sound, saving, supported devices, accessibility, common questions and how to contact us."},
+  "privacy": {"nav": "Privacy", "title": "Privacy Policy", "description": "Big Wheels collects no personal data: no accounts, ads, analytics or tracking."}
+ }
+}
