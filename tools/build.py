@@ -29,8 +29,8 @@ SRC = SITE / "src"
 PAGES = ["index", "driving", "racing", "worlds", "garage", "unlock", "help", "privacy"]
 ICONS = {"index": "home", "driving": "wheel", "racing": "flag", "worlds": "worlds", "garage": "truck",
          "unlock": "unlock", "help": "settings", "privacy": "lock-icon"}
-# The game's App Store page; None until the game is on sale.
-APP_STORE = None
+# The game's App Store page.
+APP_STORE = "https://apps.apple.com/app/id6825857828"
 SITE_URL = "https://e-oz.github.io/big-wheels-support/"
 
 SVG = {
