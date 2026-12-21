@@ -154,8 +154,9 @@ td img.inline { width: 40px; height: 40px; }
 .world .poster { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
 .world .name { display: block; font-weight: 800; padding: 8px 12px 0; }
 .world .tag { display: block; padding: 0 12px 10px; font-size: 0.85rem; color: #b45f00; font-weight: 600; }
-.world .tag.free { color: #2f8a1f; }
-@media (prefers-color-scheme: dark) { .world .tag { color: var(--gold); } .world .tag.free { color: #8ee07a; } }
+.world .tag.free, .world .tag.seasonal { color: #2f8a1f; }
+.world .tag + .tag { margin-top: -6px; }
+@media (prefers-color-scheme: dark) { .world .tag { color: var(--gold); } .world .tag.free, .world .tag.seasonal { color: #8ee07a; } }
 .tracks { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; padding: 0; margin: 12px 0; list-style: none; }
 @media (min-width: 640px) { .tracks { grid-template-columns: repeat(4, 1fr); } }
 .tracks li { margin: 0; position: relative; border-radius: 12px; overflow: hidden; }
@@ -184,3 +185,4 @@ footer p { margin: 8px 0; }
   main table { display: block; overflow-x: auto; font-size: 0.92rem; }
 }
 :lang(ja) { word-break: auto-phrase; }
+:lang(ko) { word-break: keep-all; }
