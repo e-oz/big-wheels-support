@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>レースとアイテム · Big Wheels プレイガイド</title>
+<meta name="description" content="カウントダウン、レース画面、コイン、スター、ニトロ、パワーアップ、壊せるオブジェクト、ゴール、結果、一時停止。">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://e-oz.github.io/big-wheels-support/ja/racing.html">
+<link rel="alternate" hreflang="en" href="https://e-oz.github.io/big-wheels-support/racing.html"><link rel="alternate" hreflang="ca" href="https://e-oz.github.io/big-wheels-support/ca/racing.html"><link rel="alternate" hreflang="de" href="https://e-oz.github.io/big-wheels-support/de/racing.html"><link rel="alternate" hreflang="es" href="https://e-oz.github.io/big-wheels-support/es/racing.html"><link rel="alternate" hreflang="fr" href="https://e-oz.github.io/big-wheels-support/fr/racing.html"><link rel="alternate" hreflang="it" href="https://e-oz.github.io/big-wheels-support/it/racing.html"><link rel="alternate" hreflang="ja" href="https://e-oz.github.io/big-wheels-support/ja/racing.html"><link rel="alternate" hreflang="ko" href="https://e-oz.github.io/big-wheels-support/ko/racing.html"><link rel="alternate" hreflang="nl" href="https://e-oz.github.io/big-wheels-support/nl/racing.html"><link rel="alternate" hreflang="pl" href="https://e-oz.github.io/big-wheels-support/pl/racing.html"><link rel="alternate" hreflang="pt" href="https://e-oz.github.io/big-wheels-support/pt/racing.html"><link rel="alternate" hreflang="sv" href="https://e-oz.github.io/big-wheels-support/sv/racing.html"><link rel="alternate" hreflang="zh-Hant" href="https://e-oz.github.io/big-wheels-support/zh-hant/racing.html"><link rel="alternate" hreflang="x-default" href="https://e-oz.github.io/big-wheels-support/racing.html">
+<link rel="icon" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="top">
+<a class="brand" href="../ja/"><img src="../img/title-truck.webp" alt="" width="46" height="46"><span>Big Wheels</span></a>
+<details class="lang"><summary aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.5 3.8 5.5 3.8 9s-1.2 6.5-3.8 9c-2.6-2.5-3.8-5.5-3.8-9S9.4 5.5 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>日本語</span></summary><ul><li><a href="../racing.html" hreflang="en" lang="en">English</a></li><li><a href="../ca/racing.html" hreflang="ca" lang="ca">Català</a></li><li><a href="../de/racing.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../es/racing.html" hreflang="es" lang="es">Español</a></li><li><a href="../fr/racing.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../it/racing.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../ja/racing.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="../ko/racing.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../nl/racing.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="../pl/racing.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../pt/racing.html" hreflang="pt" lang="pt">Português</a></li><li><a href="../sv/racing.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../zh-hant/racing.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details>
+</header>
+<div class="layout">
+<nav class="pages" aria-label="ガイドのページ"><ul><li><a href="../ja/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" fill="currentColor"/></svg><span>ホーム</span></a></li><li><a href="../ja/driving.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/><path d="M12 9.6V3.5M9.9 13.2 4.6 16.3M14.1 13.2l5.3 3.1" stroke="currentColor" stroke-width="2.4"/></svg><span>ドライビング</span></a></li><li><a href="../ja/racing.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V3.5" stroke="currentColor" stroke-width="2"/><path d="M6 4h14v10H6z" fill="#fff" stroke="currentColor" stroke-width="1.4"/><path d="M6 4h3.5v2.5H6zM13 4h3.5v2.5H13zM9.5 6.5H13V9H9.5zM16.5 6.5H20V9h-3.5zM6 9h3.5v2.5H6zM13 9h3.5v2.5H13zM9.5 11.5H13V14H9.5zM16.5 11.5H20V14h-3.5z" fill="currentColor"/></svg><span>レースとアイテム</span></a></li><li><a href="../ja/worlds.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="13" height="15" rx="2.5" fill="#e8742b"/><rect x="8.5" y="3" width="13" height="15" rx="2.5" fill="#ffc21a" stroke="#fff" stroke-width="1.5"/></svg><span>ワールドとコース</span></a></li><li><a href="../ja/garage.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13.5V10l3-1 2-3.5h6l2.5 3.5H20a1 1 0 0 1 1 1v3.5z" fill="currentColor"/><circle cx="7" cy="17" r="3.6" fill="currentColor" stroke="#fff" stroke-width="1.2"/><circle cx="17" cy="17" r="3.6" fill="currentColor" stroke="#fff" stroke-width="1.2"/></svg><span>ガレージ</span></a></li><li><a href="../ja/unlock.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10" width="15" height="11" rx="2.5" fill="currentColor"/><path d="M8 10V7.5a4 4 0 0 1 7.7-1.5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><span>全ワールドを解放</span></a></li><li><a href="../ja/help.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2.5h3.4l.5 2.6 1.9.8 2.2-1.5 2.4 2.4-1.5 2.2.8 1.9 2.6.5v3.4l-2.6.5-.8 1.9 1.5 2.2-2.4 2.4-2.2-1.5-1.9.8-.5 2.6h-3.4l-.5-2.6-1.9-.8-2.2 1.5-2.4-2.4 1.5-2.2-.8-1.9-2.6-.5v-3.4l2.6-.5.8-1.9-1.5-2.2 2.4-2.4 2.2 1.5 1.9-.8zM12 8.6a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8z" fill="currentColor" fill-rule="evenodd"/></svg><span>設定とヘルプ</span></a></li><li><a href="../ja/privacy.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10" width="15" height="11" rx="2.5" fill="currentColor"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><span>プライバシー</span></a></li></ul></nav>
+<main id="main">
+
+<h1>レースとアイテム</h1>
+<p class="lead">レースはあなたとトラック、そしてタイムだけ。ライバルも制限時間もないため負けはありません。ベストタイム更新、コイン集め、3つすべてのスター獲得を目指します。</p>
+<nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ol><li><a href="#start">レースを始める</a></li><li><a href="#screen">レース画面の見かた</a></li><li><a href="#pickups">アイテム</a></li><li><a href="#smash">物を壊す</a></li><li><a href="#finish">ゴールと結果</a></li><li><a href="#next">「次へ」の進み方</a></li><li><a href="#pause">一時停止</a></li></ol></nav>
+<section>
+<h2 id="start">レースを始める</h2>
+<p>ガレージで<strong>レース！</strong>をタップすると、「次のレース」カードに表示されたコースが始まります。別のコースを選びたいときはカード（<strong>コース変更</strong>）をタップしてください。詳しくは<a href="worlds.html">ワールドとコース</a>をご覧ください。</p>
+<p>読み込み中にコース名のカードが表示され、<strong>3、2、1、GO!</strong>とカウントダウンが始まります。GO!までは操作できず、GO!と同時にタイマーが動き出します。</p>
+</section>
+<section>
+<h2 id="screen">レース画面の見かた</h2>
+<ul>
+<li><strong>左上：</strong>このレースで集めたコイン<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f5b70a" stroke="#b67a00" stroke-width="1.5"/><circle cx="12" cy="12" r="6.5" fill="none" stroke="#fff3bf" stroke-width="1.6"/></svg>と、見つけるたびに埋まる3つのスター枠<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2l2.9 6.2 6.8.8-5 4.6 1.3 6.7-6-3.4-6 3.4 1.3-6.7-5-4.6 6.8-.8z" fill="#ffc21a" stroke="#c77c00" stroke-width="1.3" stroke-linejoin="round"/></svg>。</li>
+<li><strong>中央上：</strong>チェッカーフラッグ付きの進行バーと経過タイム。</li>
+<li><strong>右上：</strong>トラックをリセット、一時停止、現在の速度（km/h）。</li>
+<li><strong>左側：</strong>発動中のパワーアップと残り秒数。</li>
+<li><strong>下部：</strong><a href="driving.html#controls">操作ボタン</a>。</li>
+</ul>
+<p>取ったアイテムは画面の該当場所へ飛んでいき、届いた瞬間にカウントされます。</p>
+</section>
+<section>
+<h2 id="pickups">アイテム</h2>
+<p>コース上に浮かぶアイテムは、通過するだけで回収できます。</p>
+<table>
+<tr><th></th><th>アイテム</th><th>効果</th></tr>
+<tr><td><img class="inline" src="../img/pickups/Coin.webp" alt="" width="28" height="28"></td><td>コイン</td><td>ガレージで使えるコインが1枚増えます。列やアーチ状に並び、連続で取るほど音が少しずつ高くなります。</td></tr>
+<tr><td><img class="inline" src="../img/pickups/Star.webp" alt="" width="28" height="28"></td><td>スター</td><td>各コースに3つ隠されています。うまく走れば取れるラインにありますが、いちばん簡単な道とは限りません。</td></tr>
+<tr><td><img class="inline" src="../img/pickups/Nitro.webp" alt="" width="28" height="28"></td><td>ニトロ缶</td><td><a href="driving.html#nitro">ニトロ</a>のタンクを満タンにします。</td></tr>
+<tr><td><img class="inline" src="../img/pickups/Magnet.webp" alt="" width="28" height="28"></td><td>マグネット</td><td>8秒間、近くのコインがトラックへ吸い寄せられます。</td></tr>
+<tr><td><img class="inline" src="../img/pickups/MonsterWheels.webp" alt="" width="28" height="28"></td><td>モンスタータイヤ</td><td>8秒間、タイヤが約3分の1大きくなりグリップが上がります。</td></tr>
+<tr><td><img class="inline" src="../img/pickups/CoinDoubler.webp" alt="" width="28" height="28"></td><td>コイン2倍</td><td>10秒間、コインも壊せるオブジェクトもすべて2コイン分になります。</td></tr>
+</table>
+<p>マグネット、モンスタータイヤ、コイン2倍はパワーアップです。発動するとバナー（<em>マグネット！</em>、<em>モンスタータイヤ！</em>、<em>コイン2倍！</em>）が出ます。発動中にもう一度取ると残り時間がリセットされ、ゴールすると終了します。</p>
+</section>
+<section>
+<h2 id="smash">物を壊す</h2>
+<p>ロック採石場以降のワールドには、体当たりで壊せるオブジェクトがあります。ぶつかるとバラバラに砕け、1コイン（コイン2倍中は2コイン）手に入ります。ぶつかっても減速や衝撃、ふらつきは一切ありません。最速ライン上にあるものも、少し外れて狙うものもあります。</p>
+<table>
+<tr><th>ワールド</th><th>壊せるもの</th></tr>
+<tr><td>ロック採石場</td><td>木箱とタル</td></tr>
+<tr><td>キャンディバレー</td><td>ピンク・青・黄色のガムボールとマシュマロの山</td></tr>
+<tr><td>おばけ谷</td><td>オレンジ・白・緑のカボチャと干し草ブロック</td></tr>
+<tr><td>冬のワンダーランド</td><td>赤・緑・青のプレゼントと小さな雪だるま</td></tr>
+<tr><td>オウム島</td><td>ジャックフルーツ（ジャングル突撃）、ハスの実（ハスの入り江）、難破船のタル（難破船の島々）、素焼きの種つぼ（レインボー山頂）</td></tr>
+</table>
+<p>砂漠キャニオンとどろんこ森には壊せるオブジェクトはありません。</p>
+</section>
+<section>
+<h2 id="finish">ゴールと結果</h2>
+<p>ゴールラインを越えるとトラックが自動で止まり、結果カードが表示されます。</p>
+<ul>
+<li><strong>スター：</strong>ゴールすると最低1つ獲得でき、集めたスターと合わせて最大3つまで1つずつ点灯します。</li>
+<li><strong>コイン：</strong>このレースで集めたコインが手持ちに加わります。</li>
+<li><strong>タイム：</strong>今回のタイムとベストタイム。更新したときと初ゴール時には<em>新記録！</em>が出ます。</li>
+</ul>
+<p>各コースの最高スター数とベストタイムは記録され、遅いタイムで走っても下がりません。コインはゴールしたときだけ手持ちに加わります。途中でリトライしたりガレージへ戻ったりすると、その回のコインは失われます。</p>
+<p>結果画面のボタン：</p>
+<ul>
+<li><strong>ガレージ</strong>：ガレージに戻ります。</li>
+<li><strong>リトライ</strong>：同じコースをもう一度走ります。</li>
+<li><strong>次へ</strong>：次のコースへ進みます（下記参照）。開放中の無料コースをすべてクリアしてもロック中のワールドが残っている場合、「次へ」は<strong>もっと遊ぶ</strong>に変わり、<a href="unlock.html">全ワールドを解放</a>の内容を表示します。</li>
+</ul>
+</section>
+<section>
+<h2 id="next">「次へ」の進み方</h2>
+<p>「次へ」はロック中のワールドを飛ばし、表示順にまだクリアしていない次のコースを選びます。順番に遊べば各ワールドのコースを1つずつ走り、終わると次の開放済みワールドの1コース目へ進みます。開放中のコースをすべてクリアするとスターが足りないコースへ、全スター取得後は単純に次のコースへ進みます。</p>
+</section>
+<section>
+<h2 id="pause">一時停止</h2>
+<p>右上の一時停止をタップします。ホームジェスチャー、コントロールセンター、着信、Siriなどでゲームを離れたときも自動で一時停止します。一時停止カードには以下のボタンがあります。</p>
+<ul>
+<li><strong>再開</strong>：止めたところから続けます。</li>
+<li><strong>リトライ</strong>：コースを最初からやり直します。</li>
+<li><strong>設定</strong>：各種設定を変更します。完了で閉じると一時停止に戻り、再開時に変更が反映されます。</li>
+<li><strong>ガレージ</strong>：レースを終えてガレージへ戻ります。</li>
+</ul>
+</section>
+
+<nav class="steps" aria-label="ガイドのページ"><a class="prev" href="../ja/driving.html"><span>前へ</span>ドライビング</a><a class="next" href="../ja/worlds.html"><span>次へ</span>ワールドとコース</a></nav>
+</main>
+</div>
+<footer>
+<p><a class="store" href="https://apps.apple.com/app/id6825857828">App StoreでBig Wheelsを入手</a></p>
+<p>Big Wheelsは無料でダウンロードでき、アプリ内課金は1回のみ（任意）です。広告なし、トラッキングなし、データの収集なし。</p>
+<p><a href="../ja/help.html#contact">お問い合わせ</a> · <a href="../ja/privacy.html">プライバシー</a></p>
+<p>© 2026 Evgeniy Tuboltsev</p>
+</footer>
+<script>(function(){var c=document.querySelector('.pages [aria-current="page"]');if(c&&window.matchMedia("(max-width: 899px)").matches){var n=c.closest("ul");n.scrollLeft=c.offsetLeft-(n.clientWidth-c.clientWidth)/2}})();</script>
+</body>
+</html>

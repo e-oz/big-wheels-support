@@ -1,0 +1,30 @@
+{
+ "name": "Italiano",
+ "html_lang": "it",
+ "folder": "it",
+ "read_here": "Leggi questa guida in italiano",
+ "site_name": "Guida di Big Wheels",
+ "skip": "Vai al contenuto",
+ "language": "Lingua",
+ "menu": "Pagine della guida",
+ "on_this_page": "In questa pagina",
+ "previous": "Precedente",
+ "next": "Successiva",
+ "download": "Scarica Big Wheels dall'App Store",
+ "footer": "Big Wheels si scarica gratis, con un solo acquisto facoltativo. Niente pubblicità, nessun tracciamento, nessun dato raccolto.",
+ "contact": "Contatti",
+ "free_world": "Gratis",
+ "locked_world": "Sblocca tutti i mondi",
+ "seasonal_free": "Gratis 18 dic – 8 gen",
+ "tracks_count": "{n} piste",
+ "pages": {
+  "index": {"nav": "Home", "title": "Guida di Big Wheels", "description": "Come funziona Big Wheels: guida, gare e oggetti, i sette mondi e le 28 piste, il garage, Sblocca tutti i mondi, opzioni e aiuto."},
+  "driving": {"nav": "Guida", "title": "Guida", "description": "I comandi, lo sterzo a inclinazione, il nitro, i salti, il fango, il ghiaccio, le rocce, il ripristino del truck e il soccorso."},
+  "racing": {"nav": "Gare e oggetti", "title": "Gare e oggetti", "description": "Il conto alla rovescia, la schermata di gara, monete, stelle, nitro, potenziamenti, oggetti da sfondare, traguardo, risultati e pausa."},
+  "worlds": {"nav": "Mondi e piste", "title": "Mondi e piste", "description": "I sette mondi e le loro 28 piste, quali sono gratis, l'apertura festiva di Regno d'Inverno e come si sbloccano le piste."},
+  "garage": {"nav": "Garage", "title": "Il garage", "description": "Truck, ruote, vernice, colori dei cerchi e adesivi: provarli, comprarli con le monete e i trofei."},
+  "unlock": {"nav": "Tutti i mondi", "title": "Sblocca tutti i mondi", "description": "L'unico acquisto del gioco: cosa apre, dove comprarlo, In famiglia, Chiedi di acquistare e Ripristina acquisti."},
+  "help": {"nav": "Opzioni e aiuto", "title": "Opzioni e aiuto", "description": "Opzioni, audio, salvataggio, dispositivi supportati, lingue, accessibilità, domande frequenti e contatti."},
+  "privacy": {"nav": "Privacy", "title": "Informativa sulla privacy", "description": "Big Wheels non raccoglie dati personali: niente account, pubblicità, statistiche o tracciamento."}
+ }
+}

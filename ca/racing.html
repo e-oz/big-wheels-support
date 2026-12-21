@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Curses i objectes · Guia de Big Wheels</title>
+<meta name="description" content="El compte enrere, la pantalla de cursa, monedes, estrelles, nitro, potenciadors, objectes trencables, meta, resultats i pausa.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://e-oz.github.io/big-wheels-support/ca/racing.html">
+<link rel="alternate" hreflang="en" href="https://e-oz.github.io/big-wheels-support/racing.html"><link rel="alternate" hreflang="ca" href="https://e-oz.github.io/big-wheels-support/ca/racing.html"><link rel="alternate" hreflang="de" href="https://e-oz.github.io/big-wheels-support/de/racing.html"><link rel="alternate" hreflang="es" href="https://e-oz.github.io/big-wheels-support/es/racing.html"><link rel="alternate" hreflang="fr" href="https://e-oz.github.io/big-wheels-support/fr/racing.html"><link rel="alternate" hreflang="it" href="https://e-oz.github.io/big-wheels-support/it/racing.html"><link rel="alternate" hreflang="ja" href="https://e-oz.github.io/big-wheels-support/ja/racing.html"><link rel="alternate" hreflang="ko" href="https://e-oz.github.io/big-wheels-support/ko/racing.html"><link rel="alternate" hreflang="nl" href="https://e-oz.github.io/big-wheels-support/nl/racing.html"><link rel="alternate" hreflang="pl" href="https://e-oz.github.io/big-wheels-support/pl/racing.html"><link rel="alternate" hreflang="pt" href="https://e-oz.github.io/big-wheels-support/pt/racing.html"><link rel="alternate" hreflang="sv" href="https://e-oz.github.io/big-wheels-support/sv/racing.html"><link rel="alternate" hreflang="zh-Hant" href="https://e-oz.github.io/big-wheels-support/zh-hant/racing.html"><link rel="alternate" hreflang="x-default" href="https://e-oz.github.io/big-wheels-support/racing.html">
+<link rel="icon" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Salta al contingut</a>
+<header class="top">
+<a class="brand" href="../ca/"><img src="../img/title-truck.webp" alt="" width="46" height="46"><span>Big Wheels</span></a>
+<details class="lang"><summary aria-label="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.5 3.8 5.5 3.8 9s-1.2 6.5-3.8 9c-2.6-2.5-3.8-5.5-3.8-9S9.4 5.5 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Català</span></summary><ul><li><a href="../racing.html" hreflang="en" lang="en">English</a></li><li><a href="../ca/racing.html" hreflang="ca" lang="ca" aria-current="true">Català</a></li><li><a href="../de/racing.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../es/racing.html" hreflang="es" lang="es">Español</a></li><li><a href="../fr/racing.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../it/racing.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../ja/racing.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/racing.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../nl/racing.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="../pl/racing.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="../pt/racing.html" hreflang="pt" lang="pt">Português</a></li><li><a href="../sv/racing.html" hreflang="sv" lang="sv">Svenska</a></li><li><a href="../zh-hant/racing.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></details>
+</header>
+<div class="layout">
+<nav class="pages" aria-label="Pàgines de la guia"><ul><li><a href="../ca/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" fill="currentColor"/></svg><span>Inici</span></a></li><li><a href="../ca/driving.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/><path d="M12 9.6V3.5M9.9 13.2 4.6 16.3M14.1 13.2l5.3 3.1" stroke="currentColor" stroke-width="2.4"/></svg><span>Conducció</span></a></li><li><a href="../ca/racing.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V3.5" stroke="currentColor" stroke-width="2"/><path d="M6 4h14v10H6z" fill="#fff" stroke="currentColor" stroke-width="1.4"/><path d="M6 4h3.5v2.5H6zM13 4h3.5v2.5H13zM9.5 6.5H13V9H9.5zM16.5 6.5H20V9h-3.5zM6 9h3.5v2.5H6zM13 9h3.5v2.5H13zM9.5 11.5H13V14H9.5zM16.5 11.5H20V14h-3.5z" fill="currentColor"/></svg><span>Curses i objectes</span></a></li><li><a href="../ca/worlds.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="13" height="15" rx="2.5" fill="#e8742b"/><rect x="8.5" y="3" width="13" height="15" rx="2.5" fill="#ffc21a" stroke="#fff" stroke-width="1.5"/></svg><span>Mons i pistes</span></a></li><li><a href="../ca/garage.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13.5V10l3-1 2-3.5h6l2.5 3.5H20a1 1 0 0 1 1 1v3.5z" fill="currentColor"/><circle cx="7" cy="17" r="3.6" fill="currentColor" stroke="#fff" stroke-width="1.2"/><circle cx="17" cy="17" r="3.6" fill="currentColor" stroke="#fff" stroke-width="1.2"/></svg><span>Garatge</span></a></li><li><a href="../ca/unlock.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10" width="15" height="11" rx="2.5" fill="currentColor"/><path d="M8 10V7.5a4 4 0 0 1 7.7-1.5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><span>Tots els mons</span></a></li><li><a href="../ca/help.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2.5h3.4l.5 2.6 1.9.8 2.2-1.5 2.4 2.4-1.5 2.2.8 1.9 2.6.5v3.4l-2.6.5-.8 1.9 1.5 2.2-2.4 2.4-2.2-1.5-1.9.8-.5 2.6h-3.4l-.5-2.6-1.9-.8-2.2 1.5-2.4-2.4 1.5-2.2-.8-1.9-2.6-.5v-3.4l2.6-.5.8-1.9-1.5-2.2 2.4-2.4 2.2 1.5 1.9-.8zM12 8.6a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8z" fill="currentColor" fill-rule="evenodd"/></svg><span>Ajustos i ajuda</span></a></li><li><a href="../ca/privacy.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10" width="15" height="11" rx="2.5" fill="currentColor"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><span>Privadesa</span></a></li></ul></nav>
+<main id="main">
+
+<h1>Curses i objectes</h1>
+<p class="lead">Una cursa sou tu, el teu camió i el cronòmetre. No hi ha rivals ni límit de temps, així que no pots perdre: corres per millorar el teu temps, guanyar més monedes i aconseguir les tres estrelles.</p>
+<nav class="toc" aria-label="En aquesta pàgina"><p>En aquesta pàgina</p><ol><li><a href="#start">Començar una cursa</a></li><li><a href="#screen">La pantalla de cursa</a></li><li><a href="#pickups">Objectes</a></li><li><a href="#smash">Trencar coses</a></li><li><a href="#finish">La meta i els resultats</a></li><li><a href="#next">On porta Següent</a></li><li><a href="#pause">Pausa</a></li></ol></nav>
+<section>
+<h2 id="start">Començar una cursa</h2>
+<p>Toca <strong>A CÓRRER!</strong> al garatge per iniciar la pista de la targeta PROPERA CURSA. Per triar-ne una altra, toca la targeta (<strong>Canviar pista</strong>); consulta <a href="worlds.html">Mons i pistes</a>.</p>
+<p>Mentre es carrega, es mostra una targeta amb el nom de la pista. Després comença el compte enrere: <strong>3, 2, 1, JA!</strong> Els controls no fan res fins a JA!, i el rellotge arrenca llavors.</p>
+</section>
+<section>
+<h2 id="screen">La pantalla de cursa</h2>
+<ul>
+<li><strong>A dalt a l'esquerra:</strong> les teves monedes <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f5b70a" stroke="#b67a00" stroke-width="1.5"/><circle cx="12" cy="12" r="6.5" fill="none" stroke="#fff3bf" stroke-width="1.6"/></svg> en aquesta cursa i tres espais d'estrella <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2l2.9 6.2 6.8.8-5 4.6 1.3 6.7-6-3.4-6 3.4 1.3-6.7-5-4.6 6.8-.8z" fill="#ffc21a" stroke="#c77c00" stroke-width="1.3" stroke-linejoin="round"/></svg> que s'omplen a mesura que les trobes.</li>
+<li><strong>A dalt al centre:</strong> una barra amb bandera de quadres que indica fins on has arribat i el temps de cursa.</li>
+<li><strong>A dalt a la dreta:</strong> Reiniciar camió, Pausa i la teva velocitat en km/h.</li>
+<li><strong>Costat esquerre:</strong> els potenciadors actius amb els segons que els queden.</li>
+<li><strong>A baix:</strong> els <a href="driving.html#controls">controls de conducció</a>.</li>
+</ul>
+<p>Tot el que reculls vola cap al seu lloc a la pantalla i suma quan hi arriba.</p>
+</section>
+<section>
+<h2 id="pickups">Objectes</h2>
+<p>Els objectes floten sobre la pista. Passa-hi a través per recollir-los.</p>
+<table>
+<tr><th></th><th>Objecte</th><th>Què fa</th></tr>
+<tr><td><img class="inline" src="../img/pickups/Coin.webp" alt="" width="28" height="28"></td><td>Moneda</td><td>Una moneda per al garatge. Surten en files i arcs; cada una d'una fila sona una mica més aguda.</td></tr>
+<tr><td><img class="inline" src="../img/pickups/Star.webp" alt="" width="28" height="28"></td><td>Estrella</td><td>Cada pista n'amaga tres. Són en traçades que un bon conductor pot agafar, tot i que no sempre són les més fàcils.</td></tr>
+<tr><td><img class="inline" src="../img/pickups/Nitro.webp" alt="" width="28" height="28"></td><td>Llauna de nitro</td><td>Omple del tot el dipòsit de <a href="driving.html#nitro">nitro</a>.</td></tr>
+<tr><td><img class="inline" src="../img/pickups/Magnet.webp" alt="" width="28" height="28"></td><td>Imant</td><td>Durant 8 segons, les monedes properes volen cap al camió.</td></tr>
+<tr><td><img class="inline" src="../img/pickups/MonsterWheels.webp" alt="" width="28" height="28"></td><td>Rodes Monstre</td><td>Durant 8 segons, les rodes creixen un terç i s'agafen millor.</td></tr>
+<tr><td><img class="inline" src="../img/pickups/CoinDoubler.webp" alt="" width="28" height="28"></td><td>Monedes x2</td><td>Durant 10 segons, cada moneda i cada objecte destrossat val dues monedes.</td></tr>
+</table>
+<p>Imant, Rodes Monstre i Monedes x2 són potenciadors. Quan n'activa un, surt un cartell (<em>Imant!</em>, <em>Rodes Monstre!</em>, <em>Monedes x2!</em>). Recollir-ne un que ja tens en reinicia el temps. S'acaben en creuar la meta.</p>
+</section>
+<section>
+<h2 id="smash">Trencar coses</h2>
+<p>A partir de Pedrera Rocosa, cada món posa objectes a la pista per destrossar. Xoca-hi i esclaten a trossos donant-te una moneda (dues amb Monedes x2). Trencar-los no frena, no colpeja ni desvia mai el camió. Alguns són a la millor traçada i d'altres fora per a qui hi apunti.</p>
+<table>
+<tr><th>Món</th><th>Per trencar</th></tr>
+<tr><td>Pedrera Rocosa</td><td>Caixes i barrils</td></tr>
+<tr><td>Vall dels Dolços</td><td>Boles de xiclet roses, blaves i grogues, i piles de núvols de sucre</td></tr>
+<tr><td>Fondalada Esgarrifosa</td><td>Carabasses taronges, blanques i verdes, i bales de palla</td></tr>
+<tr><td>País Hivernal</td><td>Regals vermells, verds i blaus, i petits ninots de neu</td></tr>
+<tr><td>Illa dels Lloros</td><td>Jaques (Selva al Límit), càpsules de lotus (Llacuna dels Lotus), bótes de rescat (Illes del Naufragi) i gerres de fang amb llavors (Cim de l'Arc)</td></tr>
+</table>
+<p>Canyó del Desert i Bosc Fangós no tenen res per trencar.</p>
+</section>
+<section>
+<h2 id="finish">La meta i els resultats</h2>
+<p>Creua la meta i el camió frena fins aturar-se mentre apareix la targeta de resultats:</p>
+<ul>
+<li><strong>Estrelles.</strong> Acabar dona com a mínim una estrella. Cada estrella recollida suma, fins a tres. S'il·luminen una per una.</li>
+<li><strong>Monedes</strong> recollides a la cursa, que ara passen al moneder.</li>
+<li><strong>Temps</strong> i el millor temps de la pista. Surt <em>Nou rècord!</em> quan el superes i la primera vegada que acabes.</li>
+</ul>
+<p>El joc conserva la millor puntuació d'estrelles i el millor temps de cada pista; una cursa més lenta no els abaixa mai. Les monedes només arriben al moneder quan acabes: si reintentes o tornes al garatge a mitja cursa, les monedes d'aquell intent es perden.</p>
+<p>Els botons:</p>
+<ul>
+<li><strong>Garatge</strong>: torna al garatge.</li>
+<li><strong>Reintentar</strong>: repeteix la mateixa pista.</li>
+<li><strong>Següent</strong>: la pista següent (a sota). Quan hagis acabat totes les pistes gratis obertes i encara quedin mons bloquejats, Següent passa a ser <strong>Més mons</strong>, que mostra què obre <a href="unlock.html">Desbloquejar tots els mons</a>.</li>
+</ul>
+</section>
+<section>
+<h2 id="next">On porta Següent</h2>
+<p>Següent porta a la propera pista encara no acabada en l'ordre en què es mostren els mons, saltant els bloquejats. Jugant per ordre, recorre les pistes d'un món una rere l'altra i després la primera del món obert següent. Un cop acabades totes les pistes obertes, Següent et porta a les pistes on falten estrelles i, quan les tinguis totes, simplement a la pista següent.</p>
+</section>
+<section>
+<h2 id="pause">Pausa</h2>
+<p>Toca Pausa a dalt a la dreta. La cursa també es pausa sola quan surts del joc: el gest d'inici, el Centre de control, una trucada o Siri. La targeta de pausa ofereix:</p>
+<ul>
+<li><strong>Continuar</strong>: segueix on t'has aturat.</li>
+<li><strong>Reintentar</strong>: torna a començar la pista.</li>
+<li><strong>Ajustos</strong>: canvia qualsevol ajust. Tanca'ls amb Fet i la cursa continuarà en pausa; els canvis s'apliquen en continuar.</li>
+<li><strong>Garatge</strong>: surt de la cursa.</li>
+</ul>
+</section>
+
+<nav class="steps" aria-label="Pàgines de la guia"><a class="prev" href="../ca/driving.html"><span>Anterior</span>Conducció</a><a class="next" href="../ca/worlds.html"><span>Següent</span>Mons i pistes</a></nav>
+</main>
+</div>
+<footer>
+<p><a class="store" href="https://apps.apple.com/app/id6825857828">Descarrega Big Wheels a l'App Store</a></p>
+<p>Big Wheels es descarrega gratis, amb una única compra opcional. Sense anuncis, sense seguiment i sense recollida de dades.</p>
+<p><a href="../ca/help.html#contact">Contacte</a> · <a href="../ca/privacy.html">Privadesa</a></p>
+<p>© 2026 Evgeniy Tuboltsev</p>
+</footer>
+<script>(function(){var c=document.querySelector('.pages [aria-current="page"]');if(c&&window.matchMedia("(max-width: 899px)").matches){var n=c.closest("ul");n.scrollLeft=c.offsetLeft-(n.clientWidth-c.clientWidth)/2}})();</script>
+</body>
+</html>

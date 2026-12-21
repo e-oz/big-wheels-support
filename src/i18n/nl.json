@@ -1,0 +1,30 @@
+{
+ "name": "Nederlands",
+ "html_lang": "nl",
+ "folder": "nl",
+ "read_here": "Lees deze gids in het Nederlands",
+ "site_name": "Big Wheels-spelgids",
+ "skip": "Naar de inhoud",
+ "language": "Taal",
+ "menu": "Pagina's van de gids",
+ "on_this_page": "Op deze pagina",
+ "previous": "Vorige",
+ "next": "Volgende",
+ "download": "Download Big Wheels in de App Store",
+ "footer": "Big Wheels is gratis te downloaden, met één optionele aankoop. Geen advertenties, geen tracking, geen gegevens verzameld.",
+ "contact": "Contact",
+ "free_world": "Gratis",
+ "locked_world": "Alle werelden ontgrendelen",
+ "seasonal_free": "Gratis 18 dec – 8 jan",
+ "tracks_count": "{n} banen",
+ "pages": {
+  "index": {"nav": "Home", "title": "Big Wheels-spelgids", "description": "Zo werkt Big Wheels: rijden, races en pick-ups, de zeven werelden en 28 banen, de garage, Alle werelden ontgrendelen, opties en hulp."},
+  "driving": {"nav": "Rijden", "title": "Rijden", "description": "De bediening, kantelen, nitro, sprongen, modder, ijs, rotsen, truck resetten en redding."},
+  "racing": {"nav": "Races & pick-ups", "title": "Races en pick-ups", "description": "Het aftellen, het racescherm, munten, sterren, nitro, power-ups, kapotrijden, de finish, resultaten en pauzeren."},
+  "worlds": {"nav": "Werelden & banen", "title": "Werelden en banen", "description": "De zeven werelden en hun 28 banen, welke gratis zijn, de feestdagenperiode van Winterwonderland en hoe banen opengaan."},
+  "garage": {"nav": "Garage", "title": "De garage", "description": "Trucks, wielen, lak, velgkleuren en stickers: passen, kopen met munten en de trofeeën."},
+  "unlock": {"nav": "Alle werelden", "title": "Alle werelden ontgrendelen", "description": "De enige aankoop in het spel: wat hij opent, waar je hem koopt, Delen met gezin, Vraag om te kopen en Herstel aankopen."},
+  "help": {"nav": "Opties & hulp", "title": "Opties en hulp", "description": "Opties, geluid, opslaan, ondersteunde apparaten, talen, toegankelijkheid, veelgestelde vragen en contact."},
+  "privacy": {"nav": "Privacy", "title": "Privacybeleid", "description": "Big Wheels verzamelt geen persoonsgegevens: geen accounts, advertenties, analyses of tracking."}
+ }
+}

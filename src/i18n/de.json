@@ -1,0 +1,30 @@
+{
+ "name": "Deutsch",
+ "html_lang": "de",
+ "folder": "de",
+ "read_here": "Diese Anleitung auf Deutsch lesen",
+ "site_name": "Big Wheels – Spielanleitung",
+ "skip": "Zum Inhalt springen",
+ "language": "Sprache",
+ "menu": "Seiten der Anleitung",
+ "on_this_page": "Auf dieser Seite",
+ "previous": "Zurück",
+ "next": "Weiter",
+ "download": "Big Wheels im App Store laden",
+ "footer": "Big Wheels ist kostenlos, mit einem optionalen Kauf. Keine Werbung, kein Tracking, keine Daten erfasst.",
+ "contact": "Kontakt",
+ "free_world": "Gratis",
+ "locked_world": "Alle Welten freischalten",
+ "seasonal_free": "Gratis 18. Dez. – 8. Jan.",
+ "tracks_count": "{n} Strecken",
+ "pages": {
+  "index": {"nav": "Start", "title": "Big Wheels – Spielanleitung", "description": "So funktioniert Big Wheels: Fahren, Rennen und Extras, die sieben Welten und 28 Strecken, die Garage, Alle Welten freischalten, Optionen und Hilfe."},
+  "driving": {"nav": "Fahren", "title": "Fahren", "description": "Steuerung, Neigungssteuerung, Nitro, Sprünge, Schlamm, Eis, Felsen, Zurücksetzen und Rettung."},
+  "racing": {"nav": "Rennen & Extras", "title": "Rennen und Extras", "description": "Countdown, Rennbildschirm, Münzen, Sterne, Nitro, Power-ups, Zerstörbares, Ziel, Ergebnisse und Pause."},
+  "worlds": {"nav": "Welten & Strecken", "title": "Welten und Strecken", "description": "Die sieben Welten und ihre 28 Strecken, welche kostenlos sind, die Festtage im Winterwunderland und wie Strecken aufgehen."},
+  "garage": {"nav": "Garage", "title": "Die Garage", "description": "Trucks, Räder, Lack, Felgenfarben und Sticker: anprobieren, mit Münzen kaufen und die Trophäen."},
+  "unlock": {"nav": "Alle Welten", "title": "Alle Welten freischalten", "description": "Der einzige Kauf im Spiel: was er öffnet, wo du ihn kaufst, Familienfreigabe, Kaufanfrage und Käufe wiederherstellen."},
+  "help": {"nav": "Optionen & Hilfe", "title": "Optionen und Hilfe", "description": "Optionen, Sound, Speichern, unterstützte Geräte, Sprachen, Bedienungshilfen, häufige Fragen und Kontakt."},
+  "privacy": {"nav": "Datenschutz", "title": "Datenschutzerklärung", "description": "Big Wheels erfasst keine personenbezogenen Daten: keine Konten, keine Werbung, keine Analysen, kein Tracking."}
+ }
+}
