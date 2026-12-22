@@ -1,0 +1,30 @@
+{
+ "name": "Português",
+ "html_lang": "pt",
+ "folder": "pt",
+ "read_here": "Leia este guia em português",
+ "site_name": "Guia do Big Wheels",
+ "skip": "Pular para o conteúdo",
+ "language": "Idioma",
+ "menu": "Páginas do guia",
+ "on_this_page": "Nesta página",
+ "previous": "Anterior",
+ "next": "Próxima",
+ "download": "Baixe Big Wheels na App Store",
+ "footer": "Big Wheels é grátis para baixar, com uma única compra opcional. Sem anúncios, sem rastreamento, nenhum dado coletado.",
+ "contact": "Contato",
+ "free_world": "Grátis",
+ "locked_world": "Desbloquear todos os mundos",
+ "seasonal_free": "Grátis 18 dez – 8 jan",
+ "tracks_count": "{n} pistas",
+ "pages": {
+  "index": {"nav": "Início", "title": "Guia do Big Wheels", "description": "Como funciona Big Wheels: direção, corridas e itens, os nove mundos e 36 pistas, a garagem, Desbloquear todos os mundos, ajustes e ajuda."},
+  "driving": {"nav": "Direção", "title": "Direção", "description": "Os controles, direção por inclinação, nitro, saltos, lama, gelo, pedras, reposicionar truck e resgate."},
+  "racing": {"nav": "Corridas e itens", "title": "Corridas e itens", "description": "Contagem regressiva, tela de corrida, moedas, estrelas, nitro, poderes, itens para esmagar, linha de chegada, resultados e pausa."},
+  "worlds": {"nav": "Mundos e pistas", "title": "Mundos e pistas", "description": "Os nove mundos e suas 36 pistas, quais são grátis, o período festivo de Terra do Inverno e como as pistas abrem."},
+  "garage": {"nav": "Garagem", "title": "A garagem", "description": "Trucks, rodas, pintura, cores de aros e adesivos: experimentar, comprar com moedas e os troféus."},
+  "unlock": {"nav": "Todos os mundos", "title": "Desbloquear todos os mundos", "description": "A única compra do jogo: o que ela libera, onde comprar, Compartilhamento Familiar, Pedir para Comprar e Restaurar compras."},
+  "help": {"nav": "Ajustes e ajuda", "title": "Ajustes e ajuda", "description": "Ajustes, som, progresso salvo, dispositivos compatíveis, idiomas, acessibilidade, perguntas frequentes e contato."},
+  "privacy": {"nav": "Privacidade", "title": "Política de Privacidade", "description": "Big Wheels não coleta dados pessoais: sem contas, anúncios, análises nem rastreamento."}
+ }
+}

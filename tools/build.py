@@ -76,25 +76,30 @@ def figure(folder: str, argument: str, prefix: str, kind: str) -> str:
             f'<figcaption>{caption.strip()}</figcaption></figure>')
 
 
-def world_cards(worlds: list, words: dict, prefix: str) -> str:
+def world_cards(worlds: list, code: str, words: dict, prefix: str) -> str:
     cards = []
     for world in worlds:
+        title = world["title"][code] if isinstance(world["title"], dict) else world["title"]
         tag = words["free_world"] if world["free"] else words["locked_world"]
+        seasonal = (f'<span class="tag seasonal">{html.escape(words["seasonal_free"])}</span>'
+                    if world.get("seasonal") and not world["free"] else "")
         cards.append(f'<li class="world"><a href="#{world["id"]}"><img class="poster" src="{prefix}img/worlds/'
                      f'{world["id"]}.webp" alt="" loading="lazy" width="960" height="540"><span class="name">'
-                     f'{html.escape(world["title"])}</span><span class="tag{" free" if world["free"] else ""}">{tag}'
-                     f' · {words["tracks_count"].format(n=len(world["tracks"]))}</span></a></li>')
+                     f'{html.escape(title)}</span><span class="tag{" free" if world["free"] else ""}">{tag}'
+                     f' · {words["tracks_count"].format(n=len(world["tracks"]))}</span>{seasonal}</a></li>')
     return '<ul class="worlds">' + "".join(cards) + "</ul>"
 
 
-def track_tiles(worlds: list, theme: str, prefix: str) -> str:
+def track_tiles(worlds: list, code: str, theme: str, prefix: str) -> str:
     world = next(w for w in worlds if w["id"] == theme)
-    tiles = "".join(f'<li><img src="{prefix}img/tracks/{track["id"]}.webp" alt="" loading="lazy" width="360" '
-                    f'height="270"><span>{html.escape(track["name"])}</span></li>' for track in world["tracks"])
+    tiles = "".join(
+        f'<li><img src="{prefix}img/tracks/{track["id"]}.webp" alt="" loading="lazy" width="360" '
+        f'height="270"><span>{html.escape(track["name"][code] if isinstance(track["name"], dict) else track["name"])}</span></li>'
+        for track in world["tracks"])
     return f'<ol class="tracks">{tiles}</ol>'
 
 
-def expand(fragment: str, words: dict, worlds: list, prefix: str) -> str:
+def expand(fragment: str, code: str, words: dict, worlds: list, prefix: str) -> str:
     def replace(match: re.Match) -> str:
         name, _, argument = match.group(1).strip().partition(" ")
         argument = argument.strip()
@@ -115,10 +120,10 @@ def expand(fragment: str, words: dict, worlds: list, prefix: str) -> str:
         if name in ("coin", "star"):
             return SVG[name]
         if name == "worlds":
-            return world_cards(worlds, words, prefix)
+            return world_cards(worlds, code, words, prefix)
         if name == "tracks":
-            return track_tiles(worlds, argument, prefix)
-        raise ValueError(f"unknown placeholder {match.group(0)!r}")
+            return track_tiles(worlds, code, argument, prefix)
+        raise ValueError(f"unknown placeholder {match.group(0)!r} in {code}")
 
     return re.sub(r"\[\[(.+?)\]\]", replace, fragment).replace('src="img/', f'src="{prefix}img/')
 
@@ -158,7 +163,7 @@ def link(code: str, page: str, languages: dict, prefix: str) -> str:
 def render(code: str, page: str, languages: dict, worlds: list) -> str:
     words = languages[code]
     prefix = "" if code == "en" else "../"
-    body = expand((SRC / "pages" / code / f"{page}.html").read_text(), words, worlds, prefix)
+    body = expand((SRC / "pages" / code / f"{page}.html").read_text(), code, words, worlds, prefix)
     toc = contents(body, words)
     meta = words["pages"][page]
     title = meta["title"] if page == "index" else f'{meta["title"]} · {words["site_name"]}'
@@ -266,7 +271,9 @@ def main() -> None:
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(render(code, page, languages, worlds))
             written += 1
-    print(f"{written} pages in {len(languages)} languages: {', '.join(languages)}")
+    missing = [code for code in order if code not in languages]
+    print(f"{written} pages in {len(languages)} languages: {', '.join(languages)}"
+          + (f"; not built (incomplete): {', '.join(missing)}" if missing else ""))
 
 
 if __name__ == "__main__":

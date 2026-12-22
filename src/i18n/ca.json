@@ -1,0 +1,30 @@
+{
+ "name": "Català",
+ "html_lang": "ca",
+ "folder": "ca",
+ "read_here": "Llegeix aquesta guia en català",
+ "site_name": "Guia de Big Wheels",
+ "skip": "Salta al contingut",
+ "language": "Idioma",
+ "menu": "Pàgines de la guia",
+ "on_this_page": "En aquesta pàgina",
+ "previous": "Anterior",
+ "next": "Següent",
+ "download": "Descarrega Big Wheels a l'App Store",
+ "footer": "Big Wheels es descarrega gratis, amb una única compra opcional. Sense anuncis, sense seguiment i sense recollida de dades.",
+ "contact": "Contacte",
+ "free_world": "Gratis",
+ "locked_world": "Desbloquejar tots els mons",
+ "seasonal_free": "Gratis 18 des. – 8 gen.",
+ "tracks_count": "{n} pistes",
+ "pages": {
+  "index": {"nav": "Inici", "title": "Guia de Big Wheels", "description": "Com funciona Big Wheels: conducció, curses i objectes, els nou mons i 36 pistes, el garatge, Desbloquejar tots els mons, ajustos i ajuda."},
+  "driving": {"nav": "Conducció", "title": "Conducció", "description": "Els controls, la direcció per inclinació, el nitro, els salts, el fang, el gel, les roques, el botó de reinici i el rescat."},
+  "racing": {"nav": "Curses i objectes", "title": "Curses i objectes", "description": "El compte enrere, la pantalla de cursa, monedes, estrelles, nitro, potenciadors, objectes trencables, meta, resultats i pausa."},
+  "worlds": {"nav": "Mons i pistes", "title": "Mons i pistes", "description": "Els nou mons i les seves 36 pistes, quins són gratis, la finestra nadalenca de País Hivernal i com s'obren les pistes."},
+  "garage": {"nav": "Garatge", "title": "El garatge", "description": "Camions, rodes, pintura, colors de llandes i adhesius: provar-los, comprar-los amb monedes i els trofeus."},
+  "unlock": {"nav": "Tots els mons", "title": "Desbloquejar tots els mons", "description": "L'única compra del joc: què obre, on comprar-la, En família, Demanar permís per comprar i Restaurar compres."},
+  "help": {"nav": "Ajustos i ajuda", "title": "Ajustos i ajuda", "description": "Ajustos, so, desat, dispositius compatibles, idiomes, accessibilitat, preguntes freqüents i contacte."},
+  "privacy": {"nav": "Privadesa", "title": "Política de privadesa", "description": "Big Wheels no recull dades personals: sense comptes, anuncis, analítiques ni seguiment."}
+ }
+}

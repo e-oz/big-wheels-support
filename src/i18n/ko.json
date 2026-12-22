@@ -1,0 +1,30 @@
+{
+ "name": "한국어",
+ "html_lang": "ko",
+ "folder": "ko",
+ "read_here": "이 가이드를 한국어로 읽기",
+ "site_name": "Big Wheels 플레이어 가이드",
+ "skip": "본문으로 건너뛰기",
+ "language": "언어",
+ "menu": "가이드 페이지",
+ "on_this_page": "이 페이지의 내용",
+ "previous": "이전",
+ "next": "다음",
+ "download": "App Store에서 Big Wheels 받기",
+ "footer": "Big Wheels는 무료로 다운로드할 수 있으며, 선택 사항인 인앱 구매가 하나 있습니다. 광고 없음, 추적 없음, 데이터 수집 없음.",
+ "contact": "문의",
+ "free_world": "무료",
+ "locked_world": "모든 월드 잠금 해제",
+ "seasonal_free": "12월 18일 ~ 1월 8일 무료",
+ "tracks_count": "트랙 {n}개",
+ "pages": {
+  "index": {"nav": "홈", "title": "Big Wheels 플레이어 가이드", "description": "Big Wheels의 모든 것: 주행, 레이스와 아이템, 9개 월드와 36개 트랙, 차고, 모든 월드 잠금 해제, 설정, 도움말."},
+  "driving": {"nav": "주행", "title": "주행", "description": "조작법, 기울기 조향, 니트로, 점프, 진흙, 얼음, 바위, 트럭 위치 초기화, 구조."},
+  "racing": {"nav": "레이스·아이템", "title": "레이스와 아이템", "description": "카운트다운, 레이스 화면, 코인, 별, 니트로, 파워업, 부술 수 있는 물체, 결승선, 결과, 일시 정지."},
+  "worlds": {"nav": "월드·트랙", "title": "월드와 트랙", "description": "9개 월드와 36개 트랙, 무료 월드, 겨울 원더랜드의 연말 무료 개방, 트랙이 열리는 방식."},
+  "garage": {"nav": "차고", "title": "차고", "description": "트럭, 바퀴, 도색, 림 색상, 스티커: 미리 장착해 보기, 코인으로 구매하기, 트로피."},
+  "unlock": {"nav": "모든 월드", "title": "모든 월드 잠금 해제", "description": "이 게임의 유일한 구매 항목: 열리는 항목, 구매 방법, 가족 공유, 구입 요청, 구매 복원."},
+  "help": {"nav": "설정·도움말", "title": "설정과 도움말", "description": "설정, 사운드, 저장, 지원 기기, 언어, 손쉬운 사용, 자주 묻는 질문, 문의."},
+  "privacy": {"nav": "개인정보", "title": "개인정보 처리방침", "description": "Big Wheels는 개인정보를 수집하지 않습니다. 계정, 광고, 분석, 추적이 없습니다."}
+ }
+}

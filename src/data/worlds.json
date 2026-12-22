@@ -1,162 +1,842 @@
 [
  {
+  "id": "lava",
+  "title": {
+   "en": "Lava Fields",
+   "ca": "Camps de Lava",
+   "de": "Lavafelder",
+   "es": "Campos de Lava",
+   "fr": "Champs de Lave",
+   "it": "Campi di Lava",
+   "ja": "溶岩フィールド",
+   "ko": "용암 지대",
+   "nl": "Lavavelden",
+   "pl": "Pola Lawy",
+   "pt": "Campos de Lava",
+   "sv": "Lavafälten",
+   "zh-Hant": "熔岩原野"
+  },
+  "free": true,
+  "tracks": [
+   {
+    "id": 29,
+    "name": {
+     "en": "Obsidian Gorge",
+     "ca": "Gorg d'Obsidiana",
+     "de": "Obsidian-Schlucht",
+     "es": "Cañón Obsidiana",
+     "fr": "Gorge d'Obsidienne",
+     "it": "Gola d'Ossidiana",
+     "ja": "黒曜石の峡谷",
+     "ko": "흑요석 협곡",
+     "nl": "Obsidiaan-kloof",
+     "pl": "Wąwóz Obsydianu",
+     "pt": "Garganta Obsidiana",
+     "sv": "Obsidian-klyftan",
+     "zh-Hant": "黑曜石峽谷"
+    }
+   },
+   {
+    "id": 30,
+    "name": {
+     "en": "Cinder Foundry",
+     "ca": "Fosa de Brases",
+     "de": "Glut-Schmiede",
+     "es": "Forja de Brasas",
+     "fr": "Fonderie de Braise",
+     "it": "Fucina di Braci",
+     "ja": "灼熱の溶鉱炉",
+     "ko": "불씨 주조소",
+     "nl": "Sintel-gieterij",
+     "pl": "Kuźnia Żaru",
+     "pt": "Forja de Brasas",
+     "sv": "Glöd-smedjan",
+     "zh-Hant": "熾焰鑄造廠"
+    }
+   },
+   {
+    "id": 31,
+    "name": {
+     "en": "Sulfur Springs",
+     "ca": "Fonts de Sofre",
+     "de": "Schwefel-Quellen",
+     "es": "Fuentes de Azufre",
+     "fr": "Sources de Soufre",
+     "it": "Sorgenti di Zolfo",
+     "ja": "硫黄の温泉",
+     "ko": "유황 온천",
+     "nl": "Zwavel-bronnen",
+     "pl": "Źródła Siarki",
+     "pt": "Fontes de Enxofre",
+     "sv": "Svavel-källor",
+     "zh-Hant": "硫磺溫泉"
+    }
+   },
+   {
+    "id": 32,
+    "name": {
+     "en": "Caldera Crown",
+     "ca": "Corona de Caldera",
+     "de": "Kaldera-Krone",
+     "es": "Corona de Caldera",
+     "fr": "Couronne Caldeira",
+     "it": "Corona di Caldera",
+     "ja": "カルデラ王冠",
+     "ko": "칼데라 왕관",
+     "nl": "Caldera Kroon",
+     "pl": "Korona Kaldery",
+     "pt": "Coroa da Caldeira",
+     "sv": "Kaldera-kronan",
+     "zh-Hant": "火山口王冠"
+    }
+   }
+  ]
+ },
+ {
+  "id": "moon",
+  "title": {
+   "en": "Moon Base",
+   "ca": "Base Lunar",
+   "de": "Mondbasis",
+   "es": "Base Lunar",
+   "fr": "Base Lunaire",
+   "it": "Base Lunare",
+   "ja": "月面基地",
+   "ko": "달 기지",
+   "nl": "Maanbasis",
+   "pl": "Baza Księżycowa",
+   "pt": "Base Lunar",
+   "sv": "Månbasen",
+   "zh-Hant": "月球基地"
+  },
+  "free": true,
+  "tracks": [
+   {
+    "id": 33,
+    "name": {
+     "en": "Tranquility Launchpad",
+     "ca": "Rampa Tranquil·litat",
+     "de": "Tranquility-Rampe",
+     "es": "Rampa Tranquilidad",
+     "fr": "Rampe Tranquillité",
+     "it": "Rampa Tranquillità",
+     "ja": "静かの海発射台",
+     "ko": "고요의 발사대",
+     "nl": "Tranquility-platform",
+     "pl": "Startowisko Spokoju",
+     "pt": "Rampa Tranquilidade",
+     "sv": "Tranquility-rampen",
+     "zh-Hant": "寧靜海發射台"
+    }
+   },
+   {
+    "id": 34,
+    "name": {
+     "en": "Crater Bio-Domes",
+     "ca": "Biocúpules del Cràter",
+     "de": "Krater-Biokuppeln",
+     "es": "Biodomos del Cráter",
+     "fr": "Biodômes du Cratère",
+     "it": "Biocupole del Cratere",
+     "ja": "クレーター温室ドーム",
+     "ko": "크레이터 바이오돔",
+     "nl": "Krater-biokoepels",
+     "pl": "Biokopuły Krateru",
+     "pt": "Biodomos da Cratera",
+     "sv": "Krater-biokupoler",
+     "zh-Hant": "隕石坑生態穹頂"
+    }
+   },
+   {
+    "id": 35,
+    "name": {
+     "en": "Solar Relay Canyon",
+     "ca": "Canyó Relé Solar",
+     "de": "Solar-Relais-Canyon",
+     "es": "Cañón Relé Solar",
+     "fr": "Canyon Relais Solaire",
+     "it": "Canyon Relè Solare",
+     "ja": "ソーラー中継峡谷",
+     "ko": "태양열 중계 협곡",
+     "nl": "Zonnerelais-kloof",
+     "pl": "Kanion Przekaźników",
+     "pt": "Cânion Relé Solar",
+     "sv": "Solrelä-kanjonen",
+     "zh-Hant": "太陽能中繼峽谷"
+    }
+   },
+   {
+    "id": 36,
+    "name": {
+     "en": "Earthrise Observatory",
+     "ca": "Observatori Terra",
+     "de": "Erdaufgang-Warte",
+     "es": "Observatorio Tierra",
+     "fr": "Observatoire Terre",
+     "it": "Osservatorio Terra",
+     "ja": "地球の出天文台",
+     "ko": "지구돋이 천문대",
+     "nl": "Aarde-observatorium",
+     "pl": "Obserwatorium Ziemi",
+     "pt": "Observatório Terra",
+     "sv": "Jord-observatoriet",
+     "zh-Hant": "地出天文台"
+    }
+   }
+  ]
+ },
+ {
   "id": "desert",
-  "title": "Desert Canyon",
+  "title": {
+   "en": "Desert Canyon",
+   "ca": "Canyó del Desert",
+   "de": "Wüstencanyon",
+   "es": "Cañón del Desierto",
+   "fr": "Canyon du Désert",
+   "it": "Canyon del Deserto",
+   "ja": "砂漠キャニオン",
+   "ko": "사막 협곡",
+   "nl": "Woestijnkloof",
+   "pl": "Pustynny Kanion",
+   "pt": "Cânion do Deserto",
+   "sv": "Ökenkanjon",
+   "zh-Hant": "沙漠峽谷"
+  },
   "free": true,
   "tracks": [
    {
     "id": 1,
-    "name": "First Dust"
+    "name": {
+     "en": "First Dust",
+     "ca": "Primera Pols",
+     "de": "Erster Staub",
+     "es": "Primer Polvo",
+     "fr": "Première Poussière",
+     "it": "Prima Polvere",
+     "ja": "はじまりの砂煙",
+     "ko": "첫 번째 흙먼지",
+     "nl": "Eerste Stof",
+     "pl": "Pierwszy Kurz",
+     "pt": "Primeira Poeira",
+     "sv": "Första Dammet",
+     "zh-Hant": "初試沙塵"
+    }
    },
    {
     "id": 2,
-    "name": "Cactus Alley"
+    "name": {
+     "en": "Cactus Alley",
+     "ca": "Pas dels Cactus",
+     "de": "Kaktus-Gasse",
+     "es": "Paso del Cactus",
+     "fr": "Allée des Cactus",
+     "it": "Viale dei Cactus",
+     "ja": "サボテン街道",
+     "ko": "선인장 골목",
+     "nl": "Cactuspad",
+     "pl": "Aleja Kaktusów",
+     "pt": "Trilha dos Cactos",
+     "sv": "Kaktusgränden",
+     "zh-Hant": "仙人掌大道"
+    }
    },
    {
     "id": 3,
-    "name": "Canyon Bridge"
+    "name": {
+     "en": "Canyon Bridge",
+     "ca": "Pont del Canyó",
+     "de": "Canyon-Brücke",
+     "es": "Puente del Cañón",
+     "fr": "Pont du Canyon",
+     "it": "Ponte del Canyon",
+     "ja": "キャニオン橋",
+     "ko": "협곡 다리",
+     "nl": "Kloofbrug",
+     "pl": "Most nad Kanionem",
+     "pt": "Ponte do Cânion",
+     "sv": "Kanjonbron",
+     "zh-Hant": "峽谷大橋"
+    }
    },
    {
     "id": 4,
-    "name": "Sunset Leap"
+    "name": {
+     "en": "Sunset Leap",
+     "ca": "Salt del Capvespre",
+     "de": "Abendrot-Sprung",
+     "es": "Salto al Ocaso",
+     "fr": "Saut du Couchant",
+     "it": "Salto al Tramonto",
+     "ja": "夕焼けジャンプ",
+     "ko": "노을 점프",
+     "nl": "Avondrood Sprong",
+     "pl": "Skok o Zachodzie",
+     "pt": "Salto do Ocaso",
+     "sv": "Solnedgångshoppet",
+     "zh-Hant": "日落飛躍"
+    }
    }
   ]
  },
  {
   "id": "forest",
-  "title": "Muddy Forest",
+  "title": {
+   "en": "Muddy Forest",
+   "ca": "Bosc Fangós",
+   "de": "Schlammwald",
+   "es": "Bosque Fangoso",
+   "fr": "Forêt Boueuse",
+   "it": "Foresta Fangosa",
+   "ja": "どろんこ森",
+   "ko": "진흙 숲",
+   "nl": "Modderbos",
+   "pl": "Błotny Las",
+   "pt": "Floresta Lamacenta",
+   "sv": "Leriga Skogen",
+   "zh-Hant": "泥濘森林"
+  },
   "free": false,
   "tracks": [
    {
     "id": 5,
-    "name": "Puddle Jumper"
+    "name": {
+     "en": "Puddle Jumper",
+     "ca": "Saltabassals",
+     "de": "Pfützenhüpfer",
+     "es": "Saltacharcos",
+     "fr": "Saute-Flaques",
+     "it": "Salta Pozzanghere",
+     "ja": "水たまりダッシュ",
+     "ko": "물웅덩이 점프",
+     "nl": "Plassenspringer",
+     "pl": "Skok przez Kałuże",
+     "pt": "Pula-Poças",
+     "sv": "Pölhopparen",
+     "zh-Hant": "飛越泥窪"
+    }
    },
    {
     "id": 6,
-    "name": "Waterfall Run"
+    "name": {
+     "en": "Waterfall Run",
+     "ca": "Ruta Cascada",
+     "de": "Wasserfall-Sprint",
+     "es": "Ruta Cascada",
+     "fr": "Course Cascade",
+     "it": "Corsa Cascata",
+     "ja": "滝見コース",
+     "ko": "폭포 질주",
+     "nl": "Watervalrit",
+     "pl": "Bieg pod Wodospadem",
+     "pt": "Corrida da Cascata",
+     "sv": "Vattenfallsracet",
+     "zh-Hant": "瀑布衝刺"
+    }
    },
    {
     "id": 7,
-    "name": "Timber Twist"
+    "name": {
+     "en": "Timber Twist",
+     "ca": "Corbes del Pinar",
+     "de": "Holz-Schikane",
+     "es": "Curvas del Pinar",
+     "fr": "Virages des Bois",
+     "it": "Curve nel Bosco",
+     "ja": "丸太カーブ",
+     "ko": "통나무 커브",
+     "nl": "Bomenbocht",
+     "pl": "Leśne Zakręty",
+     "pt": "Curvas da Madeira",
+     "sv": "Timmerkurvan",
+     "zh-Hant": "原木彎道"
+    }
    },
    {
     "id": 8,
-    "name": "Stormy Hollow"
+    "name": {
+     "en": "Stormy Hollow",
+     "ca": "Fondalada Tempesta",
+     "de": "Sturm-Senke",
+     "es": "Hondonada Tormenta",
+     "fr": "Combe Orageuse",
+     "it": "Conca Tempestosa",
+     "ja": "嵐の谷",
+     "ko": "폭풍의 골짜기",
+     "nl": "Stormkuil",
+     "pl": "Burzowa Kotlina",
+     "pt": "Vale da Tempestade",
+     "sv": "Stormsänkan",
+     "zh-Hant": "風暴幽谷"
+    }
    }
   ]
  },
  {
   "id": "quarry",
-  "title": "Rocky Quarry",
+  "title": {
+   "en": "Rocky Quarry",
+   "ca": "Pedrera Rocosa",
+   "de": "Steinbruch",
+   "es": "Cantera Rocosa",
+   "fr": "Carrière Rocheuse",
+   "it": "Cava Rocciosa",
+   "ja": "ロック採石場",
+   "ko": "바위 채석장",
+   "nl": "Steengroeve",
+   "pl": "Kamieniołom",
+   "pt": "Pedreira Rochosa",
+   "sv": "Stenbrottet",
+   "zh-Hant": "岩石採石場"
+  },
   "free": false,
   "tracks": [
    {
     "id": 9,
-    "name": "Gravel Pit"
+    "name": {
+     "en": "Gravel Pit",
+     "ca": "Clot de Grava",
+     "de": "Kiesgrube",
+     "es": "Foso de Grava",
+     "fr": "Fosse à Gravier",
+     "it": "Fossa di Ghiaia",
+     "ja": "じゃりピット",
+     "ko": "자갈 구덩이",
+     "nl": "Grindput",
+     "pl": "Żwirownia",
+     "pt": "Poço de Cascalho",
+     "sv": "Grusgropen",
+     "zh-Hant": "碎石坑"
+    }
    },
    {
     "id": 10,
-    "name": "Conveyor Canyon"
+    "name": {
+     "en": "Conveyor Canyon",
+     "ca": "Canyó de Cintes",
+     "de": "Förderband-Canyon",
+     "es": "Cañón de Cintas",
+     "fr": "Canyon Convoyeur",
+     "it": "Canyon dei Nastri",
+     "ja": "コンベア峡谷",
+     "ko": "컨베이어 협곡",
+     "nl": "Transportkloof",
+     "pl": "Kanion Taśmociągów",
+     "pt": "Cânion das Esteiras",
+     "sv": "Bandkanjonen",
+     "zh-Hant": "輸送帶峽谷"
+    }
    },
    {
     "id": 11,
-    "name": "Big Drop"
+    "name": {
+     "en": "Big Drop",
+     "ca": "Gran Caiguda",
+     "de": "Tiefer Fall",
+     "es": "Gran Caída",
+     "fr": "Grand Plongeon",
+     "it": "Grande Salto",
+     "ja": "ビッグドロップ",
+     "ko": "빅 드롭",
+     "nl": "Diepe Val",
+     "pl": "Wielki Spadek",
+     "pt": "Grande Queda",
+     "sv": "Stora Stupet",
+     "zh-Hant": "超級大落差"
+    }
    },
    {
     "id": 12,
-    "name": "Rockslide Finale"
+    "name": {
+     "en": "Rockslide Finale",
+     "ca": "Final Esllavissada",
+     "de": "Steinschlag-Finale",
+     "es": "Final Avalancha",
+     "fr": "Finale Éboulis",
+     "it": "Finale Frana",
+     "ja": "落石フィナーレ",
+     "ko": "낙석 피날레",
+     "nl": "Steenlawine Finale",
+     "pl": "Finał Lawiny",
+     "pt": "Final Deslizamento",
+     "sv": "Rasfinalen",
+     "zh-Hant": "落石終極戰"
+    }
    }
   ]
  },
  {
   "id": "candy",
-  "title": "Candy Valley",
+  "title": {
+   "en": "Candy Valley",
+   "ca": "Vall dels Dolços",
+   "de": "Süßigkeiten-Tal",
+   "es": "Valle de Dulces",
+   "fr": "Vallée Bonbon",
+   "it": "Valle dei Dolci",
+   "ja": "キャンディバレー",
+   "ko": "캔디 밸리",
+   "nl": "Snoepvallei",
+   "pl": "Cukierkowa Dolina",
+   "pt": "Vale dos Doces",
+   "sv": "Godisdalen",
+   "zh-Hant": "糖果山谷"
+  },
   "free": false,
   "tracks": [
    {
     "id": 13,
-    "name": "Gumdrop Getaway"
+    "name": {
+     "en": "Gumdrop Getaway",
+     "ca": "Fuga de Gominoles",
+     "de": "Gummibär-Flucht",
+     "es": "Fuga de Gominolas",
+     "fr": "Évasion Bonbon",
+     "it": "Fuga Gommosa",
+     "ja": "グミ大脱走",
+     "ko": "젤리 탈출",
+     "nl": "Gomballen Vlucht",
+     "pl": "Żelkowa Ucieczka",
+     "pt": "Fuga das Jujubas",
+     "sv": "Geléflykten",
+     "zh-Hant": "軟糖大逃亡"
+    }
    },
    {
     "id": 14,
-    "name": "Double Dip Hop"
+    "name": {
+     "en": "Double Dip Hop",
+     "ca": "Doble Salt Dolç",
+     "de": "Doppel-Hopser",
+     "es": "Doble Salto Dulce",
+     "fr": "Double Saut Sucré",
+     "it": "Doppio Balzo",
+     "ja": "ダブルホップ",
+     "ko": "더블 딥 점프",
+     "nl": "Dubbele Dip Sprong",
+     "pl": "Podwójny Skok",
+     "pt": "Salto Duplo Doce",
+     "sv": "Dubbelhoppet",
+     "zh-Hant": "雙重甜心跳"
+    }
    },
    {
     "id": 15,
-    "name": "Jellybean Gully"
+    "name": {
+     "en": "Jellybean Gully",
+     "ca": "Barranc Llaminer",
+     "de": "Gelee-Schlucht",
+     "es": "Barranco Goloso",
+     "fr": "Ravin Dragées",
+     "it": "Gola delle Gelatine",
+     "ja": "ジェリービーン渓谷",
+     "ko": "젤리빈 협곡",
+     "nl": "Snoepjeskloof",
+     "pl": "Żelkowy Wąwóz",
+     "pt": "Desfiladeiro Doce",
+     "sv": "Gelébönedalen",
+     "zh-Hant": "雷根糖山溝"
+    }
    },
    {
     "id": 16,
-    "name": "Chocolate Chasm"
+    "name": {
+     "en": "Chocolate Chasm",
+     "ca": "Abisme Xocolata",
+     "de": "Schoko-Schlucht",
+     "es": "Abismo Chocolate",
+     "fr": "Gouffre Chocolat",
+     "it": "Abisso Cioccolato",
+     "ja": "チョコの大渓谷",
+     "ko": "초콜릿 협곡",
+     "nl": "Chocoladekloof",
+     "pl": "Czekoladowa Otchłań",
+     "pt": "Abismo de Chocolate",
+     "sv": "Chokladklyftan",
+     "zh-Hant": "巧克力深淵"
+    }
    }
   ]
  },
  {
   "id": "spooky",
-  "title": "Spooky Hollow",
+  "title": {
+   "en": "Spooky Hollow",
+   "ca": "Fondalada Esgarrifosa",
+   "de": "Gruseltal",
+   "es": "Valle Tenebroso",
+   "fr": "Val Hanté",
+   "it": "Valle Stregata",
+   "ja": "おばけ谷",
+   "ko": "으스스한 골짜기",
+   "nl": "Spookdal",
+   "pl": "Upiorna Dolina",
+   "pt": "Vale Assombrado",
+   "sv": "Spökdalen",
+   "zh-Hant": "驚悚幽谷"
+  },
   "free": true,
   "tracks": [
    {
     "id": 17,
-    "name": "Lantern Lane Dash"
+    "name": {
+     "en": "Lantern Lane Dash",
+     "ca": "Cursa dels Fanalets",
+     "de": "Laternen-Sprint",
+     "es": "Carrera de Faroles",
+     "fr": "Sprint des Lanternes",
+     "it": "Corsa delle Lanterne",
+     "ja": "ランタン街道",
+     "ko": "등불 길 질주",
+     "nl": "Lantaarnrace",
+     "pl": "Wyścig Latarni",
+     "pt": "Corrida das Lanternas",
+     "sv": "Lyktloppet",
+     "zh-Hant": "燈籠小徑衝刺"
+    }
    },
    {
     "id": 18,
-    "name": "Batty Bridges"
+    "name": {
+     "en": "Batty Bridges",
+     "ca": "Ponts Ratpenat",
+     "de": "Fledermaus-Brücken",
+     "es": "Puentes Murciélago",
+     "fr": "Ponts Chauves-Souris",
+     "it": "Ponti Pipistrello",
+     "ja": "コウモリ橋",
+     "ko": "박쥐 다리",
+     "nl": "Vleermuisbruggen",
+     "pl": "Mosty Nietoperzy",
+     "pt": "Pontes dos Morcegos",
+     "sv": "Fladdermusbroarna",
+     "zh-Hant": "蝙蝠橋樑"
+    }
    },
    {
     "id": 19,
-    "name": "Moonrise Slime Slide"
+    "name": {
+     "en": "Moonrise Slime Slide",
+     "ca": "Tobogan Lunar",
+     "de": "Mond-Schleimbahn",
+     "es": "Tobogán Lunar",
+     "fr": "Glisse de Lune",
+     "it": "Scivolo Lunare",
+     "ja": "月夜のスライム坂",
+     "ko": "달빛 슬라임 슬라이드",
+     "nl": "Maanslijm Baan",
+     "pl": "Księżycowy Ślizg",
+     "pt": "Pista de Slime Lunar",
+     "sv": "Månslembanan",
+     "zh-Hant": "月昇史萊姆道"
+    }
    },
    {
     "id": 20,
-    "name": "Midnight Mega Leap"
+    "name": {
+     "en": "Midnight Mega Leap",
+     "ca": "Megasalt Nocturn",
+     "de": "Mitternachts-Sprung",
+     "es": "Megasalto Nocturno",
+     "fr": "Méga Saut Minuit",
+     "it": "Mega Salto Notturno",
+     "ja": "真夜中メガジャンプ",
+     "ko": "한밤의 메가 점프",
+     "nl": "Middernacht Sprong",
+     "pl": "Nocny Mega Skok",
+     "pt": "Mega Salto da Noite",
+     "sv": "Midnatts-Megahoppet",
+     "zh-Hant": "午夜超級大跳躍"
+    }
    }
   ]
  },
  {
   "id": "winter",
-  "title": "Winter Wonderland",
+  "title": {
+   "en": "Winter Wonderland",
+   "ca": "País Hivernal",
+   "de": "Winterwunderland",
+   "es": "País Invernal",
+   "fr": "Pays des Neiges",
+   "it": "Regno d'Inverno",
+   "ja": "冬のワンダーランド",
+   "ko": "겨울 원더랜드",
+   "nl": "Winterwonderland",
+   "pl": "Zimowa Kraina",
+   "pt": "Terra do Inverno",
+   "sv": "Vinterland",
+   "zh-Hant": "冬日仙境"
+  },
   "free": false,
   "tracks": [
    {
     "id": 21,
-    "name": "Toy Workshop Run"
+    "name": {
+     "en": "Toy Workshop Run",
+     "ca": "Taller de Joguines",
+     "de": "Spielzeug-Werkstatt",
+     "es": "Taller de Juguetes",
+     "fr": "Atelier des Jouets",
+     "it": "Officina Giocattoli",
+     "ja": "おもちゃ工房ラン",
+     "ko": "장난감 공방 질주",
+     "nl": "Speelgoedwerkplaats",
+     "pl": "Warsztat Zabawek",
+     "pt": "Oficina de Brinquedos",
+     "sv": "Leksaksverkstaden",
+     "zh-Hant": "玩具工坊衝刺"
+    }
    },
    {
     "id": 22,
-    "name": "Snowman Slide"
+    "name": {
+     "en": "Snowman Slide",
+     "ca": "Pista Ninot de Neu",
+     "de": "Schneemann-Rutsch",
+     "es": "Pista Muñeco Nieve",
+     "fr": "Glisse Bonhomme",
+     "it": "Discesa Pupazzo",
+     "ja": "雪だるまスライド",
+     "ko": "눈사람 슬라이드",
+     "nl": "Sneeuwpop Glijbaan",
+     "pl": "Ślizg Bałwana",
+     "pt": "Descida de Neve",
+     "sv": "Snögubbens Backe",
+     "zh-Hant": "雪人滑道"
+    }
    },
    {
     "id": 23,
-    "name": "Ice Castle Skate"
+    "name": {
+     "en": "Ice Castle Skate",
+     "ca": "Castell de Gel",
+     "de": "Eisschloss-Bahn",
+     "es": "Castillo de Hielo",
+     "fr": "Château de Glace",
+     "it": "Castello di Ghiaccio",
+     "ja": "氷の城スケート",
+     "ko": "얼음 성 스케이트",
+     "nl": "IJskasteel Baan",
+     "pl": "Lodowy Zamek",
+     "pt": "Castelo de Gelo",
+     "sv": "Isslottets Isbana",
+     "zh-Hant": "冰堡溜冰場"
+    }
    },
    {
     "id": 24,
-    "name": "Aurora Mountain"
+    "name": {
+     "en": "Aurora Mountain",
+     "ca": "Muntanya Aurora",
+     "de": "Polarlicht-Berg",
+     "es": "Monte Aurora",
+     "fr": "Mont Aurore",
+     "it": "Monte Aurora",
+     "ja": "オーロラ山",
+     "ko": "오로라 산",
+     "nl": "Noorderlicht Berg",
+     "pl": "Góra Zorzy",
+     "pt": "Monte Aurora",
+     "sv": "Norrskensberget",
+     "zh-Hant": "極光山脈"
+    }
    }
-  ]
+  ],
+  "seasonal": {
+   "start": "12-18",
+   "end": "01-08"
+  }
  },
  {
   "id": "parrot",
-  "title": "Parrot Island",
+  "title": {
+   "en": "Parrot Island",
+   "ca": "Illa dels Lloros",
+   "de": "Papageieninsel",
+   "es": "Isla Loro",
+   "fr": "Île aux Perroquets",
+   "it": "Isola dei Pappagalli",
+   "ja": "オウム島",
+   "ko": "앵무새 섬",
+   "nl": "Papegaaieneiland",
+   "pl": "Wyspa Papug",
+   "pt": "Ilha dos Papagaios",
+   "sv": "Papegojön",
+   "zh-Hant": "鸚鵡島"
+  },
   "free": false,
   "tracks": [
    {
     "id": 25,
-    "name": "Canopy Crash"
+    "name": {
+     "en": "Canopy Crash",
+     "ca": "Selva al Límit",
+     "de": "Dschungel-Crash",
+     "es": "Selva al Límite",
+     "fr": "Choc Canopée",
+     "it": "Schianto Giungla",
+     "ja": "ジャングル突撃",
+     "ko": "정글 크래시",
+     "nl": "Jungle Crash",
+     "pl": "Kraksa w Dżungli",
+     "pt": "Trilha da Copa",
+     "sv": "Djungelkraschen",
+     "zh-Hant": "樹冠大衝撞"
+    }
    },
    {
     "id": 26,
-    "name": "Lily Lagoon"
+    "name": {
+     "en": "Lily Lagoon",
+     "ca": "Llacuna dels Lotus",
+     "de": "Seerosen-Lagune",
+     "es": "Laguna de Lotos",
+     "fr": "Lagon aux Nénuphars",
+     "it": "Laguna delle Ninfee",
+     "ja": "ハスの入り江",
+     "ko": "연꽃 석호",
+     "nl": "Lelielagune",
+     "pl": "Laguna Lilii",
+     "pt": "Lagoa das Vitórias",
+     "sv": "Näckroslagunen",
+     "zh-Hant": "睡蓮潟湖"
+    }
    },
    {
     "id": 27,
-    "name": "Shipwreck Isles"
+    "name": {
+     "en": "Shipwreck Isles",
+     "ca": "Illes del Naufragi",
+     "de": "Wrack-Inseln",
+     "es": "Islas del Naufragio",
+     "fr": "Îles des Épaves",
+     "it": "Isole dei Relitti",
+     "ja": "難破船の島々",
+     "ko": "난파선 제도",
+     "nl": "Scheepswrak Eilanden",
+     "pl": "Wyspy Wraków",
+     "pt": "Ilhas do Naufrágio",
+     "sv": "Skeppsvraksöarna",
+     "zh-Hant": "沉船群島"
+    }
    },
    {
     "id": 28,
-    "name": "Rainbow Summit"
+    "name": {
+     "en": "Rainbow Summit",
+     "ca": "Cim de l'Arc",
+     "de": "Regenbogen-Gipfel",
+     "es": "Cumbre Arcoíris",
+     "fr": "Sommet Arc-en-Ciel",
+     "it": "Vetta Arcobaleno",
+     "ja": "レインボー山頂",
+     "ko": "무지개 정상",
+     "nl": "Regenboogtop",
+     "pl": "Tęczowy Szczyt",
+     "pt": "Pico do Arco-Íris",
+     "sv": "Regnbågstoppen",
+     "zh-Hant": "彩虹山頂"
+    }
    }
   ]
  }
