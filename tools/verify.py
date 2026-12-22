@@ -131,9 +131,9 @@ def verify_xcstrings(game: Path, languages: dict, html_by_key: dict[tuple[str, s
 
     garage_terms = [
         # Trucks
-        "Rumbler", "Boulder", "Splasher", "Sandhopper", "Rocket", "Jack", "Candy Coupe", "Whirlwind", "Tinsel Express",
+        "Rumbler", "Boulder", "Splasher", "Sandhopper", "Rocket", "Jack", "Lunar Rover", "Candy Coupe", "Whirlwind", "Tinsel Express",
         # Wheels
-        "Classic", "Knobby", "Paddle", "Rocky", "Cookie", "Ice",
+        "Classic", "Knobby", "Paddle", "Rocky", "Lunar", "Magma", "Cookie", "Ice",
         # Paints
         "Original", "Sunshine", "Fire Red", "Tangerine", "Lime", "Ocean", "Bubblegum", "Midnight", "Pearl",
         "Matte Black", "Matte White", "Bronze", "Candy Red", "Candy Blue", "Candy Purple", "Candy Green",

@@ -18,10 +18,10 @@
  "seasonal_free": "Gratis 18. Dez. – 8. Jan.",
  "tracks_count": "{n} Strecken",
  "pages": {
-  "index": {"nav": "Start", "title": "Big Wheels – Spielanleitung", "description": "So funktioniert Big Wheels: Fahren, Rennen und Extras, die sieben Welten und 28 Strecken, die Garage, Alle Welten freischalten, Optionen und Hilfe."},
+  "index": {"nav": "Start", "title": "Big Wheels – Spielanleitung", "description": "So funktioniert Big Wheels: Fahren, Rennen und Extras, die neun Welten und 36 Strecken, die Garage, Alle Welten freischalten, Optionen und Hilfe."},
   "driving": {"nav": "Fahren", "title": "Fahren", "description": "Steuerung, Neigungssteuerung, Nitro, Sprünge, Schlamm, Eis, Felsen, Zurücksetzen und Rettung."},
   "racing": {"nav": "Rennen & Extras", "title": "Rennen und Extras", "description": "Countdown, Rennbildschirm, Münzen, Sterne, Nitro, Power-ups, Zerstörbares, Ziel, Ergebnisse und Pause."},
-  "worlds": {"nav": "Welten & Strecken", "title": "Welten und Strecken", "description": "Die sieben Welten und ihre 28 Strecken, welche kostenlos sind, die Festtage im Winterwunderland und wie Strecken aufgehen."},
+  "worlds": {"nav": "Welten & Strecken", "title": "Welten und Strecken", "description": "Die neun Welten und ihre 36 Strecken, welche kostenlos sind, die Festtage im Winterwunderland und wie Strecken aufgehen."},
   "garage": {"nav": "Garage", "title": "Die Garage", "description": "Trucks, Räder, Lack, Felgenfarben und Sticker: anprobieren, mit Münzen kaufen und die Trophäen."},
   "unlock": {"nav": "Alle Welten", "title": "Alle Welten freischalten", "description": "Der einzige Kauf im Spiel: was er öffnet, wo du ihn kaufst, Familienfreigabe, Kaufanfrage und Käufe wiederherstellen."},
   "help": {"nav": "Optionen & Hilfe", "title": "Optionen und Hilfe", "description": "Optionen, Sound, Speichern, unterstützte Geräte, Sprachen, Bedienungshilfen, häufige Fragen und Kontakt."},

@@ -18,10 +18,10 @@
  "seasonal_free": "12月18日–1月8日 免費",
  "tracks_count": "{n} 條賽道",
  "pages": {
-  "index": {"nav": "主頁", "title": "Big Wheels 玩家指南", "description": "Big Wheels 完整說明：駕駛、比賽與道具、七大世界與 28 條賽道、車庫、解鎖全部世界、設定與說明。"},
+  "index": {"nav": "主頁", "title": "Big Wheels 玩家指南", "description": "Big Wheels 完整說明：駕駛、比賽與道具、九大世界與 36 條賽道、車庫、解鎖全部世界、設定與說明。"},
   "driving": {"nav": "駕駛", "title": "駕駛", "description": "操作方式、傾斜轉向、氮氣、跳躍、泥濘、冰面、岩石、重設卡車與救援。"},
   "racing": {"nav": "比賽與道具", "title": "比賽與道具", "description": "倒數計時、比賽畫面、金幣、星星、氮氣、強化道具、可撞碎物體、終點、成績與暫停。"},
-  "worlds": {"nav": "世界與賽道", "title": "世界與賽道", "description": "七大世界與 28 條賽道、免費世界、冬日仙境節日免費開放，以及賽道解鎖方式。"},
+  "worlds": {"nav": "世界與賽道", "title": "世界與賽道", "description": "九大世界與 36 條賽道、免費世界、冬日仙境節日免費開放，以及賽道解鎖方式。"},
   "garage": {"nav": "車庫", "title": "車庫", "description": "卡車、輪胎、烤漆、輪框顏色與貼紙：試裝、以金幣購買與獎盃。"},
   "unlock": {"nav": "解鎖全部世界", "title": "解鎖全部世界", "description": "遊戲唯一的購買項目：包含內容、購買位置、家人共享、購買前詢問與回復購買。"},
   "help": {"nav": "設定與說明", "title": "設定與說明", "description": "設定、音效、存檔、支援裝置、語言、輔助使用、常見問題與聯絡方式。"},

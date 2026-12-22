@@ -18,10 +18,10 @@
  "seasonal_free": "Gratis 18 dic – 8 ene",
  "tracks_count": "{n} pistas",
  "pages": {
-  "index": {"nav": "Inicio", "title": "Guía de Big Wheels", "description": "Cómo funciona Big Wheels: conducción, carreras y objetos, los siete mundos y 28 pistas, el garaje, Desbloquear todos los mundos, ajustes y ayuda."},
+  "index": {"nav": "Inicio", "title": "Guía de Big Wheels", "description": "Cómo funciona Big Wheels: conducción, carreras y objetos, los nueve mundos y 36 pistas, el garaje, Desbloquear todos los mundos, ajustes y ayuda."},
   "driving": {"nav": "Conducción", "title": "Conducción", "description": "Los controles, la dirección por inclinación, el nitro, los saltos, el barro, el hielo, las rocas, reiniciar camión y el rescate."},
   "racing": {"nav": "Carreras y objetos", "title": "Carreras y objetos", "description": "La cuenta atrás, la pantalla de carrera, monedas, estrellas, nitro, potenciadores, objetos rompibles, la meta, los resultados y la pausa."},
-  "worlds": {"nav": "Mundos y pistas", "title": "Mundos y pistas", "description": "Los siete mundos y sus 28 pistas, cuáles son gratis, el acceso navideño a País Invernal y cómo se desbloquean las pistas."},
+  "worlds": {"nav": "Mundos y pistas", "title": "Mundos y pistas", "description": "Los nueve mundos y sus 36 pistas, cuáles son gratis, el acceso navideño a País Invernal y cómo se desbloquean las pistas."},
   "garage": {"nav": "Garaje", "title": "El garaje", "description": "Camiones, ruedas, pintura, colores de llantas y pegatinas: probarlos, comprarlos con monedas y los trofeos."},
   "unlock": {"nav": "Todos los mundos", "title": "Desbloquear todos los mundos", "description": "La única compra del juego: qué abre, dónde comprarla, En familia, Solicitar la compra y Restaurar compras."},
   "help": {"nav": "Ajustes y ayuda", "title": "Ajustes y ayuda", "description": "Ajustes, sonido, guardado, dispositivos compatibles, idiomas, accesibilidad, preguntas frecuentes y cómo contactarnos."},

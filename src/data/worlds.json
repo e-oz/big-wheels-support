@@ -1,5 +1,191 @@
 [
  {
+  "id": "lava",
+  "title": {
+   "en": "Lava Fields",
+   "ca": "Camps de Lava",
+   "de": "Lavafelder",
+   "es": "Campos de Lava",
+   "fr": "Champs de Lave",
+   "it": "Campi di Lava",
+   "ja": "溶岩フィールド",
+   "ko": "용암 지대",
+   "nl": "Lavavelden",
+   "pl": "Pola Lawy",
+   "pt": "Campos de Lava",
+   "sv": "Lavafälten",
+   "zh-Hant": "熔岩原野"
+  },
+  "free": true,
+  "tracks": [
+   {
+    "id": 29,
+    "name": {
+     "en": "Obsidian Gorge",
+     "ca": "Gorg d'Obsidiana",
+     "de": "Obsidian-Schlucht",
+     "es": "Cañón Obsidiana",
+     "fr": "Gorge d'Obsidienne",
+     "it": "Gola d'Ossidiana",
+     "ja": "黒曜石の峡谷",
+     "ko": "흑요석 협곡",
+     "nl": "Obsidiaan-kloof",
+     "pl": "Wąwóz Obsydianu",
+     "pt": "Garganta Obsidiana",
+     "sv": "Obsidian-klyftan",
+     "zh-Hant": "黑曜石峽谷"
+    }
+   },
+   {
+    "id": 30,
+    "name": {
+     "en": "Cinder Foundry",
+     "ca": "Fosa de Brases",
+     "de": "Glut-Schmiede",
+     "es": "Forja de Brasas",
+     "fr": "Fonderie de Braise",
+     "it": "Fucina di Braci",
+     "ja": "灼熱の溶鉱炉",
+     "ko": "불씨 주조소",
+     "nl": "Sintel-gieterij",
+     "pl": "Kuźnia Żaru",
+     "pt": "Forja de Brasas",
+     "sv": "Glöd-smedjan",
+     "zh-Hant": "熾焰鑄造廠"
+    }
+   },
+   {
+    "id": 31,
+    "name": {
+     "en": "Sulfur Springs",
+     "ca": "Fonts de Sofre",
+     "de": "Schwefel-Quellen",
+     "es": "Fuentes de Azufre",
+     "fr": "Sources de Soufre",
+     "it": "Sorgenti di Zolfo",
+     "ja": "硫黄の温泉",
+     "ko": "유황 온천",
+     "nl": "Zwavel-bronnen",
+     "pl": "Źródła Siarki",
+     "pt": "Fontes de Enxofre",
+     "sv": "Svavel-källor",
+     "zh-Hant": "硫磺溫泉"
+    }
+   },
+   {
+    "id": 32,
+    "name": {
+     "en": "Caldera Crown",
+     "ca": "Corona de Caldera",
+     "de": "Kaldera-Krone",
+     "es": "Corona de Caldera",
+     "fr": "Couronne Caldeira",
+     "it": "Corona di Caldera",
+     "ja": "カルデラ王冠",
+     "ko": "칼데라 왕관",
+     "nl": "Caldera Kroon",
+     "pl": "Korona Kaldery",
+     "pt": "Coroa da Caldeira",
+     "sv": "Kaldera-kronan",
+     "zh-Hant": "火山口王冠"
+    }
+   }
+  ]
+ },
+ {
+  "id": "moon",
+  "title": {
+   "en": "Moon Base",
+   "ca": "Base Lunar",
+   "de": "Mondbasis",
+   "es": "Base Lunar",
+   "fr": "Base Lunaire",
+   "it": "Base Lunare",
+   "ja": "月面基地",
+   "ko": "달 기지",
+   "nl": "Maanbasis",
+   "pl": "Baza Księżycowa",
+   "pt": "Base Lunar",
+   "sv": "Månbasen",
+   "zh-Hant": "月球基地"
+  },
+  "free": true,
+  "tracks": [
+   {
+    "id": 33,
+    "name": {
+     "en": "Tranquility Launchpad",
+     "ca": "Rampa Tranquil·litat",
+     "de": "Tranquility-Rampe",
+     "es": "Rampa Tranquilidad",
+     "fr": "Rampe Tranquillité",
+     "it": "Rampa Tranquillità",
+     "ja": "静かの海発射台",
+     "ko": "고요의 발사대",
+     "nl": "Tranquility-platform",
+     "pl": "Startowisko Spokoju",
+     "pt": "Rampa Tranquilidade",
+     "sv": "Tranquility-rampen",
+     "zh-Hant": "寧靜海發射台"
+    }
+   },
+   {
+    "id": 34,
+    "name": {
+     "en": "Crater Bio-Domes",
+     "ca": "Biocúpules del Cràter",
+     "de": "Krater-Biokuppeln",
+     "es": "Biodomos del Cráter",
+     "fr": "Biodômes du Cratère",
+     "it": "Biocupole del Cratere",
+     "ja": "クレーター温室ドーム",
+     "ko": "크레이터 바이오돔",
+     "nl": "Krater-biokoepels",
+     "pl": "Biokopuły Krateru",
+     "pt": "Biodomos da Cratera",
+     "sv": "Krater-biokupoler",
+     "zh-Hant": "隕石坑生態穹頂"
+    }
+   },
+   {
+    "id": 35,
+    "name": {
+     "en": "Solar Relay Canyon",
+     "ca": "Canyó Relé Solar",
+     "de": "Solar-Relais-Canyon",
+     "es": "Cañón Relé Solar",
+     "fr": "Canyon Relais Solaire",
+     "it": "Canyon Relè Solare",
+     "ja": "ソーラー中継峡谷",
+     "ko": "태양열 중계 협곡",
+     "nl": "Zonnerelais-kloof",
+     "pl": "Kanion Przekaźników",
+     "pt": "Cânion Relé Solar",
+     "sv": "Solrelä-kanjonen",
+     "zh-Hant": "太陽能中繼峽谷"
+    }
+   },
+   {
+    "id": 36,
+    "name": {
+     "en": "Earthrise Observatory",
+     "ca": "Observatori Terra",
+     "de": "Erdaufgang-Warte",
+     "es": "Observatorio Tierra",
+     "fr": "Observatoire Terre",
+     "it": "Osservatorio Terra",
+     "ja": "地球の出天文台",
+     "ko": "지구돋이 천문대",
+     "nl": "Aarde-observatorium",
+     "pl": "Obserwatorium Ziemi",
+     "pt": "Observatório Terra",
+     "sv": "Jord-observatoriet",
+     "zh-Hant": "地出天文台"
+    }
+   }
+  ]
+ },
+ {
   "id": "desert",
   "title": {
    "en": "Desert Canyon",

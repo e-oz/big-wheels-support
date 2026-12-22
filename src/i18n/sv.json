@@ -18,10 +18,10 @@
  "seasonal_free": "Gratis 18 dec – 8 jan",
  "tracks_count": "{n} banor",
  "pages": {
-  "index": {"nav": "Hem", "title": "Big Wheels – spelguide", "description": "Så fungerar Big Wheels: körning, lopp och prylar, de sju världarna och 28 banorna, garaget, Lås upp alla världar, inställningar och hjälp."},
+  "index": {"nav": "Hem", "title": "Big Wheels – spelguide", "description": "Så fungerar Big Wheels: körning, lopp och prylar, de nio världarna och 36 banorna, garaget, Lås upp alla världar, inställningar och hjälp."},
   "driving": {"nav": "Körning", "title": "Körning", "description": "Kontroller, lutningsstyrning, nitro, hopp, lera, is, stenar, återställ truck och räddning."},
   "racing": {"nav": "Lopp & prylar", "title": "Lopp och prylar", "description": "Nedräkningen, loppskärmen, mynt, stjärnor, nitro, bonusar, saker att krossa, målgång, resultat och paus."},
-  "worlds": {"nav": "Världar & banor", "title": "Världar och banor", "description": "De sju världarna och deras 28 banor, vilka som är gratis, julperioden i Vinterland och hur banor öppnas."},
+  "worlds": {"nav": "Världar & banor", "title": "Världar och banor", "description": "De nio världarna och deras 36 banor, vilka som är gratis, julperioden i Vinterland och hur banor öppnas."},
   "garage": {"nav": "Garage", "title": "Garaget", "description": "Truckar, hjul, lack, fälgfärger och dekaler: prova dem, köp med mynt och troféerna."},
   "unlock": {"nav": "Alla världar", "title": "Lås upp alla världar", "description": "Spelets enda köp: vad det öppnar, var du köper det, Familjedelning, Be om att få köpa och Återställ köp."},
   "help": {"nav": "Inställningar & hjälp", "title": "Inställningar och hjälp", "description": "Inställningar, ljud, sparande, enheter som stöds, språk, hjälpmedel, vanliga frågor och kontakt."},

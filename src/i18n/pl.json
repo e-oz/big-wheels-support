@@ -18,10 +18,10 @@
  "seasonal_free": "Za darmo 18 gru – 8 sty",
  "tracks_count": "{n} trasy",
  "pages": {
-  "index": {"nav": "Start", "title": "Poradnik Big Wheels", "description": "Jak działa Big Wheels: jazda, wyścigi i znajdźki, siedem światów i 28 tras, garaż, Odblokuj wszystkie światy, ustawienia i pomoc."},
+  "index": {"nav": "Start", "title": "Poradnik Big Wheels", "description": "Jak działa Big Wheels: jazda, wyścigi i znajdźki, dziewięć światów i 36 tras, garaż, Odblokuj wszystkie światy, ustawienia i pomoc."},
   "driving": {"nav": "Jazda", "title": "Jazda", "description": "Sterowanie, sterowanie przechyłem, nitro, skoki, błoto, lód, skały, reset ciężarówki i ratunek."},
   "racing": {"nav": "Wyścigi i znajdźki", "title": "Wyścigi i znajdźki", "description": "Odliczanie, ekran wyścigu, monety, gwiazdki, nitro, bonusy, obiekty do rozbicia, meta, wyniki i pauza."},
-  "worlds": {"nav": "Światy i trasy", "title": "Światy i trasy", "description": "Siedem światów i 28 tras, które są darmowe, świąteczne otwarcie Zimowej Krainy i jak odblokowują się trasy."},
+  "worlds": {"nav": "Światy i trasy", "title": "Światy i trasy", "description": "Dziewięć światów i 36 tras, które są darmowe, świąteczne otwarcie Zimowej Krainy i jak odblokowują się trasy."},
   "garage": {"nav": "Garaż", "title": "Garaż", "description": "Ciężarówki, koła, lakier, kolory felg i naklejki: przymierzanie, kupowanie za monety i trofea."},
   "unlock": {"nav": "Wszystkie światy", "title": "Odblokuj wszystkie światy", "description": "Jedyny zakup w grze: co otwiera, gdzie go kupić, Chmura rodzinna, Poproś o zakup i Przywróć zakupy."},
   "help": {"nav": "Ustawienia i pomoc", "title": "Ustawienia i pomoc", "description": "Ustawienia, dźwięk, zapisywanie, obsługiwane urządzenia, języki, dostępność, częste pytania i kontakt."},

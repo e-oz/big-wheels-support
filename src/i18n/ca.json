@@ -18,10 +18,10 @@
  "seasonal_free": "Gratis 18 des. – 8 gen.",
  "tracks_count": "{n} pistes",
  "pages": {
-  "index": {"nav": "Inici", "title": "Guia de Big Wheels", "description": "Com funciona Big Wheels: conducció, curses i objectes, els set mons i 28 pistes, el garatge, Desbloquejar tots els mons, ajustos i ajuda."},
+  "index": {"nav": "Inici", "title": "Guia de Big Wheels", "description": "Com funciona Big Wheels: conducció, curses i objectes, els nou mons i 36 pistes, el garatge, Desbloquejar tots els mons, ajustos i ajuda."},
   "driving": {"nav": "Conducció", "title": "Conducció", "description": "Els controls, la direcció per inclinació, el nitro, els salts, el fang, el gel, les roques, el botó de reinici i el rescat."},
   "racing": {"nav": "Curses i objectes", "title": "Curses i objectes", "description": "El compte enrere, la pantalla de cursa, monedes, estrelles, nitro, potenciadors, objectes trencables, meta, resultats i pausa."},
-  "worlds": {"nav": "Mons i pistes", "title": "Mons i pistes", "description": "Els set mons i les seves 28 pistes, quins són gratis, la finestra nadalenca de País Hivernal i com s'obren les pistes."},
+  "worlds": {"nav": "Mons i pistes", "title": "Mons i pistes", "description": "Els nou mons i les seves 36 pistes, quins són gratis, la finestra nadalenca de País Hivernal i com s'obren les pistes."},
   "garage": {"nav": "Garatge", "title": "El garatge", "description": "Camions, rodes, pintura, colors de llandes i adhesius: provar-los, comprar-los amb monedes i els trofeus."},
   "unlock": {"nav": "Tots els mons", "title": "Desbloquejar tots els mons", "description": "L'única compra del joc: què obre, on comprar-la, En família, Demanar permís per comprar i Restaurar compres."},
   "help": {"nav": "Ajustos i ajuda", "title": "Ajustos i ajuda", "description": "Ajustos, so, desat, dispositius compatibles, idiomes, accessibilitat, preguntes freqüents i contacte."},
